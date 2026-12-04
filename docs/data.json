@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T12:33+09:00",
+ "updated_at": "2026-12-04T20:29+09:00",
  "collected_since": "2026-10-11T11:36+09:00",
  "categories": [
   {
@@ -29,6 +29,1194 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "ee0b7e773e7d242c",
+   "title": "動画編集もAI画像生成も妥協したくない！ RTX 5070＆32GBメモリー搭載のマウス製PCが8万5000円引き",
+   "link": "https://ascii.jp/elem/000/004/458/4458166/?rss",
+   "source": "ASCII.jp",
+   "summary": "マウスコンピューターのクリエイター向けPC「DAIV KM-I7G70」がブラックフライデーセールで8万5000円引き。Core i7、GeForce RTX 5070、32GBメモリーを搭載する実力派です。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T20:00+09:00",
+   "via": "ASCII.jp"
+  },
+  {
+   "id": "ca6fe5b61c522969",
+   "title": "生成AI時代の放送倫理 BPOと放送局が意見交換 広島（HOME広島ホームテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ERm5nZkstbFRic0s0LW5xTDJ6UWlVNEI0UldrMV85VF9SSnVrcTB2OU5LeTZRVGtrYi1sU3ZKWktYel9NaTZieEQ1a0tXOWZxYUhRSTZEbDNTRmUtY3J6M3VWWEd2TXgtNVFIS0hiTTViZm4tcFg3ejl0LWNNZTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "生成AI時代の放送倫理 BPOと放送局が意見交換 広島（HOME広島ホームテレビ） Yahoo!ニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:39+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "cb2ff9937b1e4c14",
+   "title": "NEC、既存システム分析からコード生成・変換まで支援するサービス開始 Claude Code活用",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PWFBIcXo2cXR2Tlo4U2xuWm9GelJBR1RGWlhOY29TdjlyYkdkSEJTOHhwQjQ5S2prelNyVEIwdm1peVpqcUVyX29fQ2tmX0VibWU3VkdR?oc=5",
+   "source": "EnterpriseZine",
+   "summary": "NEC、既存システム分析からコード生成・変換まで支援するサービス開始 Claude Code活用 EnterpriseZine",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:35+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "b14bdb8382b025f4",
+   "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkpKWUQxWktGWUZZNlZ5RERlUDc4ZEJDeVpWdUJ2ekhCbmRseG9tUW5KR1NScUxtMjhiZ2Yxb0c1UDc1WTQ4MWpsUWtLbE9ZdjFyeXFGVXhFdnVwTTB1WnJGM296VThpOG55dHFIZGNONWQydjAyQUI4WE1qQmZPTUdnMUxEbU5meTg2V0x3YkJUX1RO?oc=5",
+   "source": "GIGAZINE",
+   "summary": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気 GIGAZINE",
+   "categories": [
+    "genai",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:30+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "1adff4028839a59f",
+   "title": "カラクリ、PC操作AIエージェントの誤操作を防ぐ「ガードレール」構築支援 ローカルLLMに対応",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pMkdwcllEUmVycGRDY2dobXRZeHA4SGRxRE1LR1hyX3NKUlhWUVl4WkptU2lmTGI0X3VGVTlidk9KM1U2Q0tXcmtib25ha1hDTE5vUXB3?oc=5",
+   "source": "EnterpriseZine",
+   "summary": "カラクリ、PC操作AIエージェントの誤操作を防ぐ「ガードレール」構築支援 ローカルLLMに対応 EnterpriseZine",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:28+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "de05d3e1c2bd6e1a",
+   "title": "OpenAIの売上高伸び悩み、社内目標約20%下回るペース－WSJ報道",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUs3WEo1MmhaOUhubTJzSjd4SElwX0ZicXRnajZ4TlRIVGhIWFJmdkdING5fTk91WXBnZzJ0M2pNMGNnNnNFTXFoVHYtdHd3SVhYYkRyUTFCWWNvUEFITG5VM1lmbU44TG9Ud3UwTnBrODJ3R29jZGV0dVIwSjZNRjIwN2NKcWswV256Yndn?oc=5",
+   "source": "Bloomberg.com",
+   "summary": "OpenAIの売上高伸び悩み、社内目標約20%下回るペース－WSJ報道 Bloomberg.com",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:24+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "4633781067a75c49",
+   "title": "富士通系、AI向け通信制御基盤を共同構築 シンガポール企業と",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4SENJOENmLWR4eWJBUmdXdExVcUpQbzc2ZEJUN1hHNmtEOWVvQmRya2ttT2tJVmx0R2dnNTMyV2ZpcWNFVFFFRlVyY2NDTUtUQkZnU0RlQ3Jhc3dIU2F5dTBVbE15bHRDYktvaA?oc=5",
+   "source": "日本経済新聞",
+   "summary": "富士通系、AI向け通信制御基盤を共同構築 シンガポール企業と 日本経済新聞",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:14+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "e912184d6e682ee4",
+   "title": "Google、検索履歴を生成AIの学習に使わせない設定を追加 履歴の保存は継続可能",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoLWM4YTczb09zZl9fZlUzcm44VlAxZ01yRWNzM0NVUm5JendzNXNGaUV3cFVfa3E5OUNQRkRjcUk1eXIxbEs1Nl90UkhYTHd2WThSdW1jM0RQTTRVREEtSDBMRnE5b1Np?oc=5",
+   "source": "マイナビニュース",
+   "summary": "Google、検索履歴を生成AIの学習に使わせない設定を追加 履歴の保存は継続可能 マイナビニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:02+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "8c74843260b6fc2e",
+   "title": "AIエージェント、ストリーミングサービスの脅威に | ニュース | IT×エンタメの最前線を届ける",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83YlRTdExHSWE2S1RzYXg3aldrVkZCWTVoX0gweFF3YzVoaUgxdnZFaXJNMU50UEtWdV95em90TmJ1Tjhxdzhj?oc=5",
+   "source": "MEDIAMIXI",
+   "summary": "AIエージェント、ストリーミングサービスの脅威に | ニュース | IT×エンタメの最前線を届ける MEDIAMIXI",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T18:50+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "1245ba8387cd99f2",
+   "title": "日経平均 6万円割り込む AI・半導体銘柄中心に売られる",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHYy1IVlZFZEkwNDA5ejZMNXM4U0xTYXRicmdiLV9wVW41Z0ZidXNtamtob2pMZjBYTlQ4Vl9MZ3Z6NFVYRHZSdWUySW91dkhuZ1B1dkc3bldTRWJ1SmxfS1ppc2tMMjY2VXRsa2NEdk56QQ?oc=5",
+   "source": "テレ朝NEWS",
+   "summary": "日経平均 6万円割り込む AI・半導体銘柄中心に売られる テレ朝NEWS",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T18:36+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "3914803db654f0cd",
+   "title": "NEC、企業向けに基幹システム刷新サービス アンソロピックのAI活用",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY0NOcXRKbENMa1hGNGRMWTVSeUk3dkItMG1lOERLUURPdC1rcG5RckM1dUtYWDJuSlMtcjZBeHhhdHN4QWpvazJPNWZ5aHFIOHZsOVNwTFFYRkpFT3NTMnkwcnZONzFVQTdXYg?oc=5",
+   "source": "日本経済新聞",
+   "summary": "NEC、企業向けに基幹システム刷新サービス アンソロピックのAI活用 日本経済新聞",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T18:26+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "f70c6031aec18ee3",
+   "title": "製造業の生成AI活用において約7割が限界を実感。4人に1人が会社支給以外のAIを併用",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5saWNIWjdoWjZQdkRPaFBXLTNtTDNOaVYzeGF3YkxPWTFxMGRTeV9TZk1yN1BYX0RzZ1ZTWV9vcldOTXF3REJZRnhCeGdORTR1VkdZX2xicDc4MHBRQW84UzBsbzZ1Umdq?oc=5",
+   "source": "マイナビニュース",
+   "summary": "製造業の生成AI活用において約7割が限界を実感。4人に1人が会社支給以外のAIを併用 マイナビニュース",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T18:16+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "dbdb5b63eb067e3f",
+   "title": "韓国、AI･半導体需要を追い風に累計輸出額は初の１兆ドル突破（Asia Weekly）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52TTBIZENwRFAxVkJONXlqLXFXbldaX3hadkk3cHlSNVROeG4weHZ4ZmI4OGNCcDI2ci1RenRHWk9qUHQ5ZlRJWmdNSXo5ck1aQ0RhbWFGMmRKVGc?oc=5",
+   "source": "第一ライフ資産運用経済研究所",
+   "summary": "韓国、AI･半導体需要を追い風に累計輸出額は初の１兆ドル突破（Asia Weekly） 第一ライフ資産運用経済研究所",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T18:01+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "20fb1edd37753a0f",
+   "title": "日本・米国・中国・欧州・韓国の5カ国の特許データベースに対応する知財AIエージェント「AI Samurai MCPサーバー」好評発売中",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13dFBHMVF5VEplMmNOMmlEVFR6dkNjbkdJUWVBR3M0cWRJTXdfTlJ1RzlIZ2cxSm1ON0hGc29jZEZFRlhfeXhaMlFiNUdlblduTVRRQTZaUl8zMV9Za1FFemstdWZ1NXdVaGc?oc=5",
+   "source": "PR TIMES",
+   "summary": "日本・米国・中国・欧州・韓国の5カ国の特許データベースに対応する知財AIエージェント「AI Samurai MCPサーバー」好評発売中 PR TIMES",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "release",
+   "published": "2026-12-04T17:58+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "株式会社AI Samurai"
+  },
+  {
+   "id": "02a6e8e631e21de3",
+   "title": "NEC、業務システムをClaude Codeで刷新するSIサービス、コードは脆弱性を診断、作業証跡も記録",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLdTdPbTROUFVYQ3F1bmJsOEphejdXX0JaLVBzdGV3NU9rLV9EeGlCOEJCaGdYRWs3LTlMWWtXaWlLR3FRcTlLUXZ1ZjdsNkFSaXRr?oc=5",
+   "source": "IT Leaders",
+   "summary": "NEC、業務システムをClaude Codeで刷新するSIサービス、コードは脆弱性を診断、作業証跡も記録 IT Leaders",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:44+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "df17255a1f45f1f7",
+   "title": "9割超が人とのつながりに「AIで代替できない価値がある」と回答。生成AI時代の意識を調査",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51Z3dFQS1tSW82TkpKZW1QWTV0Qkh1QkZLZUJBcVgtT1hKRmV2VC1icDVRZkdLWURWUWdvZFV6eGNRbmlUQ2pOaFVqZk00eVNDMDFlTV9uM3ZJaE5kWmh1YmJjUm51ZmM3REduNTJNY05FRHc?oc=5",
+   "source": "AIsmiley",
+   "summary": "9割超が人とのつながりに「AIで代替できない価値がある」と回答。生成AI時代の意識を調査 AIsmiley",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:43+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "7075e67d076304f0",
+   "title": "モノタロウ、2,800万点超から用途や条件で資材を提案する「モノタロウAI」提供開始",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UcnVZcGdWdV9QdHU3OUVZT3lrLS1QSDcxSGpLN1R3TzJjZkJaLWFwOW1jYUVQVTBuSHNvRlBoLW5oVjJJWWxwakxqSEdEeDNFT19Gc2lJa1JIcUcwMGVsTjFSLXpOaE85b21fc01SYw?oc=5",
+   "source": "AIsmiley",
+   "summary": "モノタロウ、2,800万点超から用途や条件で資材を提案する「モノタロウAI」提供開始 AIsmiley",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:43+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "d3f6e5cd9acc42dc",
+   "title": "政府、AIエージェントのルール整備で事業者の自律的な協力を優先 競争上の論点も点検",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeXRaLWRSTFBDZDJycVFDUWw3aGtYUkJCUjB4QTNlUWYyVVBPRkxrMXFCSzRIZ2oyMWFjRHpocXNheThUZFMtdW52aVRUVFdOb2JVN3ZjdVgxdnNJVEYycUE2WkVDdFN5YktZeElXNzZhdGNCeGhnQ0hCYWRIcTdpN3ZfUlc1MzVXaGQ2bUZuVUVPbHF2dThTNnI3cG01bWZwXzVzQzBRenc4V3JYZmlKSlhBWjZhYzNMY3puQm0yM0FRdUszbHRuWE5mMjVDOVNVSmFBcG5UWWZBTkp6TFV2MmhsYw?oc=5",
+   "source": "디지털투데이",
+   "summary": "政府、AIエージェントのルール整備で事業者の自律的な協力を優先 競争上の論点も点検 디지털투데이",
+   "categories": [
+    "genai",
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:37+09:00",
+   "via": "Googleニュース「AI 規制・法律」"
+  },
+  {
+   "id": "c3bff0e86fcc59f6",
+   "title": "欧州株下落、AI懐疑論が半導体株を直撃 エヌビディア公聴会も市場を揺さぶる",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TR2xQUHFaVnNOYWVHMV9HWTA0RVBQNVBHWUJNeW9NRmlGUjJZVGF3MENpcTc4b0lwaEItM0ctQzZZVkZjZDd2QlN2WVFzaC1ZWmx2Wk9ZUEtJNkdOYXFvREY3amtITG0zSUFlcl9jSVhWZGpw?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "欧州株下落、AI懐疑論が半導体株を直撃 エヌビディア公聴会も市場を揺さぶる BigGo ファイナンス",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:35+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "0f5a41bb5aed1443",
+   "title": "生成AIに月12万円課金して年収2000万円…大手IT企業を1年未満で退社→タイで“ホテル暮らし”の25歳女性経営者が、AIに仕事を丸投げする理由（文春オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uclhUUWgyLVZuNzZPNW1qeEMxNXpLQUN6dTljbkJ6RmFCOG5ZT3Y5RDVyZzBCTHJDNDhuNk5ibUtROGZlVmd6OGVKVmd3T2N0X0NtRzJrZE4tVXdxc2FxakJBWXIxUDhoVXdFX2lya0d3Y1ZseUFnUHBNandTVEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "生成AIに月12万円課金して年収2000万円…大手IT企業を1年未満で退社→タイで“ホテル暮らし”の25歳女性経営者が、AIに仕事を丸投げする理由（文春オンライン） Yahoo!ニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:30+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "b009ed1b36d19747",
+   "title": "「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00WDhSVFpmdXpkRmh0aWtLeFd5c2hBcjlYSFM3d0p0TGNITzMzVDc3T1llTGxIZE5MdUVMaGxXT1pfcEpvSGxPRjlRMXJUa0Y4Mm52bG1xOXNkNWRMRHV3WERvTGdxZw?oc=5",
+   "source": "Game*Spark",
+   "summary": "「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる Game*Spark",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:30+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "7cc47d514c443f62",
+   "title": "ルネサス、シャープ亀山第2工場買収へ AI普及で液晶→半導体拠点 [AIの時代]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sbEk1XzRyNElCY0ZxdzFoY0IwbGZ2Y2JGLXhZblZJRklKaHRmMFNUZ05PSUJydkZFMUNONE1pRFU4bENZN0JoRm40V2ZYMkdZenV1OUlDZGh4c092aTR2NjU1MFhrcmc?oc=5",
+   "source": "朝日新聞",
+   "summary": "ルネサス、シャープ亀山第2工場買収へ AI普及で液晶→半導体拠点 [AIの時代] 朝日新聞",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:30+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "a30236896484b9a4",
+   "title": "来週の日経平均見通し（12/7～12/11）｜オープンAI報道で6万円割れ！AI株安再燃か？米雇用統計・FOMC・米CPIに注目 2026年12月4日",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKeXhrZEpBME1KeHlvZTl4Vm5PTTA5UmpZVjhOeTQtSlJ4ejlnTm85SXpONjRwZmxoWm1WV3lRTHJzOE4wQ0JBNVJteGRPc1pVYUpHanUyM1YzQThGMC1NU0d0UQ?oc=5",
+   "source": "外為どっとコム",
+   "summary": "来週の日経平均見通し（12/7～12/11）｜オープンAI報道で6万円割れ！AI株安再燃か？米雇用統計・FOMC・米CPIに注目 2026年12月4日 外為どっとコム",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:28+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "8b2c7cd045937afc",
+   "title": "OpenAIのチーフエコノミスト務める天才研究者が我が子に教える「AI時代を生き抜く4つのスキル」",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTZXN1BzTXZSRTZSeV84UFNfdWlIWjVudVM5eno0a2tLejhUV2l6ZDJ2MmdfV2hNT0NBRDBoQmlPbkFKMC1PLVRjN3dPcDJ2ZkNQUkxvQVZKTlhmdXZ1MW8wVk9yMldQY0J0MHVrS3Nla1BpbmZlN3E5WDV5Q2dLXzkwWFdBQTZPYlB4bmRXYUtYNGxVcUt0RlV1SDNQNlBX?oc=5",
+   "source": "Business Insider Japan",
+   "summary": "OpenAIのチーフエコノミスト務める天才研究者が我が子に教える「AI時代を生き抜く4つのスキル」 Business Insider Japan",
+   "categories": [
+    "genai",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:05+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "3937daf8ce5e7a83",
+   "title": "AIエージェントの性能を低下させる隠れたリスク",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMTRQMFV4QjdCOWtnS0MxM2JLeV91WVJzSWpIY3V5OFRGLVVBYS0xSVZabkpYRUc0TWhmWFl4NHczQVZVbjUtR1NuRE44bjhrVjUtM0R5dGVZb2dvbGwtU0NoTHlYSTRnYm44SG12TWRuSTFKVkZMLVdteURGV2xLMkRPUUctMzVwZ2FydnZtNmZwTnpHUXBFa19iS3M?oc=5",
+   "source": "IBM",
+   "summary": "AIエージェントの性能を低下させる隠れたリスク IBM",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:02+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "8cf525ffcaadbc3e",
+   "title": "LayerX、「Ai Workforce」で一人ひとりが育てたAIをチームの力に変える「Shaping Agent」を発表",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQMzVYN2s3aHVLV25ySzlXNU1JeGoyVTA5cGtjY3JacmRoTkhBbDFBQXBpYTZHbW5GMHcwa1lEdExEcVNYMDhGSGhPaUdtODhUN0E?oc=5",
+   "source": "Ai Workforce",
+   "summary": "LayerX、「Ai Workforce」で一人ひとりが育てたAIをチームの力に変える「Shaping Agent」を発表 Ai Workforce",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:02+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "948760be2fa8bdb5",
+   "title": "財務におけるAI：実際に機能しているもの",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VSzNvRDNHcWNmcFZRd3REUThmS0xtV2JyZXZwTDRXRnJ3dW1idmYtUVNqck0tYzYtRFFUTVF5Mjc0SEFEYzFoUldVNVlJeEp4YmpWSW9KTGFYSVR1aWRlRVV2X09BZ3kz?oc=5",
+   "source": "IBM",
+   "summary": "財務におけるAI：実際に機能しているもの IBM",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:02+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "8194abbecf194860",
+   "title": "ソニー田中社長「空間AIプラットフォームで新たな感動体験を創出」",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41S29CdEdLbG9TXzYxTFMzUmI4WUdKQkZMNk9CT29BaUhLRzJmZ21JYjJHSjJJRG53SWtuNnpqQXNGUVI2R1RlUnpzQ1NYbkg5Mk1iYUdfUElvZ19tYTVjZWRoSWNXcVk1cG11STItMGcxaG9Mdk1xS3BuM0k?oc=5",
+   "source": "日経ビジネス電子版",
+   "summary": "ソニー田中社長「空間AIプラットフォームで新たな感動体験を創出」 日経ビジネス電子版",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:00+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "37bdcd5f720f5340",
+   "title": "韓国政府、AIエージェント「Pickle論争」で業界招集…「規制より協力」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16cm1ZYm95TnAyczA0dmNJSm9GQWJ2ZWRLVDloOFVCRUYyV1V1Y1c0SUVuaGQ0eVAwbWxEdWMxZl83VEVyZDAyOFdQXzltU2ctTWUyNnQwOXI4VmZ0M3pUcE5GaUZXY0NQMTFDR2tjcVVXQ3dh?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "韓国政府、AIエージェント「Pickle論争」で業界招集…「規制より協力」 BigGo ファイナンス",
+   "categories": [
+    "genai",
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:55+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "b3836d0556b24acf",
+   "title": "「何が悪いねん」埼玉・戸田市議の生成AI画像拡散が物議も本人は開き直り…“イメージ図”と強調もSNS疑問の声【馬喰町駅突き落とし事件】（女性自身）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RWRvZ0lKc3NOeUZoRmhtNmVfV2dYc2ItU3FQNWQwZXV4VmF4OEgzZGNBU3U3bGlkRnhtaUVFWUhBY201Vm5TbFhhUHRkcjRldk96YnFaSF9ZUWM0MGhxQWQtWUV2N3hPR19pbFQtZFFnN1pkUHJIc3ViYjhXMlU?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「何が悪いねん」埼玉・戸田市議の生成AI画像拡散が物議も本人は開き直り…“イメージ図”と強調もSNS疑問の声【馬喰町駅突き落とし事件】（女性自身） Yahoo!ニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:50+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "7a340c2c05afcb7c",
+   "title": "NEC、Claude Codeで基幹刷新支援を12月開始 先行適用で実装・テスト工数約7割減",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pOEs3aF9heThLbkprRkJhSjl1VFZtX3pwdnctdUFwSFp2czMxWm1wT3pGbHM3QzhFWWJueExmRFhuN0hZdEhOaGxRN3l1OFRpeXZ3?oc=5",
+   "source": "ビジネス+IT",
+   "summary": "NEC、Claude Codeで基幹刷新支援を12月開始 先行適用で実装・テスト工数約7割減 ビジネス+IT",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:45+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "a839902b4627354a",
+   "title": "AIが何でも答える時代に なぜ「手で書く」のか 脳の実験と1行の問いで考える生成AIとの付き合い方（尾藤克之） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdE84Njd2UUtEeFA2N0ZwNmI1ZW1EZUhKaWdxb2N1cVZVaWR6eEs4TXg0Zy1zb0M0elBvMDViWFpGN2F1M3FHMlNFNzFDUnplWk9OOFlOcEJjTzMySExEcEx0bzVqeElJeExhdHo4WGNqVklGR0FzQ3N6UFlhOWZQQU9wbjJkUVJs?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "AIが何でも答える時代に なぜ「手で書く」のか 脳の実験と1行の問いで考える生成AIとの付き合い方（尾藤克之） - エキスパート Yahoo!ニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:44+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "3c9f2a77d4d7e34b",
+   "title": "【12/21開催ウェビナー】「現場の属人化解消」と「攻めの情シス化」を同時に叶える！予測と開発の先端企業2社が徹底解説〜属人的な需要予測から脱却と、AI駆動開発による内製化・組織変革のリアル",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oY0ZiRXdEWC1PdDV3LVh3dk9NUzB6YmhJVVZxaGZkOEt3OUtnd2hoWkZCaVdTZXpsWW5rZG1vdWoyRy1MZ1ZJNE9sbWlFXzZIcWpyX2NlVFJCX3c?oc=5",
+   "source": "AIsmiley",
+   "summary": "【12/21開催ウェビナー】「現場の属人化解消」と「攻めの情シス化」を同時に叶える！予測と開発の先端企業2社が徹底解説〜属人的な需要予測から脱却と、AI駆動開発による内製化・組織変革のリアル AIsmiley",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:43+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "a0287bfa3df35f48",
+   "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+   "source": "ITmedia AI+",
+   "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:36+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "feb3bd14e88ebf25",
+   "title": "OpenAIが売上高増に苦戦、社内目標を約20%下回る－WSJ報道",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oZkt0cS11WFV4SllFcTBYV1l6OGNQUHpSMmFNYndHeFhWbXphSGhNRFVWY0tkanEtSzRQSGUtc3lyZC1rQ1hIcFN1dkJSYnhpakx5WEF0Uk5BNEdYNWZ1SEtZblV2M2c?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "OpenAIが売上高増に苦戦、社内目標を約20%下回る－WSJ報道 TBS NEWS DIG",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:30+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "ad4a127aa9e95daa",
+   "title": "EYの調査：AIエージェントの管理体制が整備されている組織ほど、コスト削減効果が高いと報告する傾向があり、成長に向けた再投資を行う傾向も強い",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FZlRoQVBJTkJIaEZ2R0RlbXo1TVE1THU2ZW5ReTRHY3E5MktvVzFka3dIRXB1Ry1zdWtyWWZ1dmNNYmdXUHNhOTJDRzljeGRQOEMtUTVQSUJMSGc?oc=5",
+   "source": "共同通信PRワイヤー",
+   "summary": "EYの調査：AIエージェントの管理体制が整備されている組織ほど、コスト削減効果が高いと報告する傾向があり、成長に向けた再投資を行う傾向も強い 共同通信PRワイヤー",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:28+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "b3fcd88557915fd6",
+   "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
+   "source": "日本経済新聞",
+   "summary": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ 日本経済新聞",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:26+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "9197b8633cd48ad5",
+   "title": "NEC、「Claude Code」でシステム刷新を支援 12月から提供 日本総研の先行事例でコーディング・テスト工数を約70％削減",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMG9jb0V6THFkYndhaFJlSnlRcjBNTGkxcWJSbU9ac0Ftb3Y5cnl5YkFCY1VHd3ZuY0hkdkp0cUVJNDFERHE5a3dNRjI0QVVrWGhkVXZYOEFZd2gwSkhJZ01aUQ?oc=5",
+   "source": "株式会社インプレス",
+   "summary": "NEC、「Claude Code」でシステム刷新を支援 12月から提供 日本総研の先行事例でコーディング・テスト工数を約70％削減 株式会社インプレス",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:21+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "e0cd456e0731e04d",
+   "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ AIが暗号技術を脅かす恐れめぐり",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tdEY1RjFKcGNCZzBMekVvV3owWnFjUGdldnNiLXo5aFRPY3YyT2NkOXlVVG1YMnY2Q3FFeDZ2ZklxM0xSVFZmRFg0LW1LeEFBUXlIWFhUcWNZTkc4ajlIedIBZkFVX3lxTFBfVW5YbUNsSUs2bmZxc2ZUaWdQcmtQUWNMSmFLdFpZcDBsZWZqZGpWdmdEb1dIN2hVWERhZ0lqeEdiWFYwN0tqTkMyS1FMZ1dLbHdoSUJTb0F5ZnZNU2VUUTV3MTBTQQ?oc=5",
+   "source": "BBC",
+   "summary": "テクノロジー大手、セキュリティー強化を緊急呼びかけ AIが暗号技術を脅かす恐れめぐり BBC",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:17+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "6c7d9ed7f7238824",
+   "title": "日経平均は7日ぶり反落、6万円割れ ＡＩ・半導体株安が重し",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSmdJMVA3Nk9ISmprZk9jd3kxWEh6LU5qTTVuY1hZb1dzTFNsRnUtZlVWRDdnTEFOdFp6OEJBSV90Ti1WUWpGc25WWEcyNFI1R2F6TjNMUVM4NVdkMUZRSWdWOWo5SV9SbVR1N3pGZlRqRlhQM01LRXNaaXJ0R0VBOFFGUGJTdw?oc=5",
+   "source": "Reuters",
+   "summary": "日経平均は7日ぶり反落、6万円割れ ＡＩ・半導体株安が重し Reuters",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:14+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "8444735ef30fd77c",
+   "title": "【47都道府県を調査】職員向けの生成AIの利用指針、公式サイトで本文を確認できたのは17都道府県（36.2%）。策定の",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RRndkWjZxMi1KTm9PLUFzeGVyeHhURmVjc01tRUZPbXFnZUwwWVFZSE9tTWVHWVA2UlRDTENmRWFWZ1BwMFllX0lKMktDendVblI0Y3NseThmc1VVejQwU0Y0SkV4aDVS?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "【47都道府県を調査】職員向けの生成AIの利用指針、公式サイトで本文を確認できたのは17都道府県（36.2%）。策定の ニコニコニュース",
+   "categories": [
+    "genai",
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:00+09:00",
+   "via": "Googleニュース「AI 規制・法律」"
+  },
+  {
+   "id": "8519b6a331b8155b",
+   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+   "source": "ITmedia AI+",
+   "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T16:00+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "0ef6240d157d0e79",
+   "title": "日経平均が一時1500円超安、OpenAI売上高の目標未達観測でAI・半導体株に売り",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96c1BPZjRUOHp1SDJoeV9tdXhwajI1cG5sam54QzhKbW42VjEzdFkySF9pRDgzQkVUZWpoMmN2WlljRFk1cmJkclJJcWw1R0hwVVpMcGJad0dWTVJ3SG12TVRPM0xtSkJ6ODdvblQycnkwZmhk?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "日経平均が一時1500円超安、OpenAI売上高の目標未達観測でAI・半導体株に売り BigGo ファイナンス",
+   "categories": [
+    "genai",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:55+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "0e3f06aa5f62fa6f",
+   "title": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GaXdxSVhhTmVGTFRtWWgyenFsTTRuYk5BYW9TX0VsbGNrNkxEbzQ1d0VXZHhLMXBCRW9rLTZOcFZGWXZBcTVsRV9mX09kaEZxQU92Vmg2MnQ4Yzg2b0JfZFZCaXFBVXdWcFE?oc=5",
+   "source": "GIGAZINE",
+   "summary": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める GIGAZINE",
+   "categories": [
+    "genai",
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:55+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "e9fc77ec5fa714da",
+   "title": "社員の66％が日常的に生成AIを活用！その一方で企業に不足しているものとは!?",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wV1JmTUo5WmdHeEpwUlQ0Wks4T2tUdkZ5djl0dXctV2FiOGZGYVNWN25aN3pqc2NYNW81eHZRbDE5WW5Ba2hpS01oNA?oc=5",
+   "source": "DXマガジン",
+   "summary": "社員の66％が日常的に生成AIを活用！その一方で企業に不足しているものとは!? DXマガジン",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:49+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "c7683efd9881084f",
+   "title": "AIを使う・使わないによって売上額が変わるかも？大企業調査で見えた意外な結果",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqaGRTTTVoZFBoaU9IaVdBb1hsQUhmWXNLNmMyZkVyZWtHeklCZ0JsSE16dWhVU1J0ZjA1Yi0weDRMMG9zZHByX1dIMDhFVGs?oc=5",
+   "source": "DXマガジン",
+   "summary": "AIを使う・使わないによって売上額が変わるかも？大企業調査で見えた意外な結果 DXマガジン",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:43+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "007fa04d2662944d",
+   "title": "中学生が生成AI活用し課題解決に挑戦 三重 鈴鹿",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxQWdEZXlTc0RLV0NSVmNpQzFvNWk4YkhkUzhiOFBpc3Z4Y0VBazlOSFlNQ2t3cHkweXFjTWJ3N2NjU1JRb0lESHprVk9QTi1FX3NoVlA3aUVUMXRQdkZV?oc=5",
+   "source": "NHKニュース",
+   "summary": "中学生が生成AI活用し課題解決に挑戦 三重 鈴鹿 NHKニュース",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:38+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "223a507e67b92cdc",
+   "title": "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hYWQ0bGFmY1FLZkdaLUx3djJaRUNMOV9qdU1PeTZXaUZuckR0Q09NX0cwc0tGc3B1OHR6LURSUjV1Z2UwNGdCdHJpODZuQ2tXbWIw?oc=5",
+   "source": "ZDNET Japan",
+   "summary": "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用 ZDNET Japan",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:30+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "bcd4d8285d198910",
+   "title": "韓国政府、AIエージェントの開発・流通・活用のオープン型プラットフォームを公開…Kakao・Nol Universeが参加",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yNWF3bzBCREFzeEdZeUZKQTlRZ0FoOHFFcXRIcFIwcVZudUNmNENfemJUa1pIX0tjUTNjTEFnSnIxVWwyMkg4RldtbWh4T1JvcDVkMFJQd3pGX1psQzFUN0RsSnE5S2V1UHNia1prSUtPMFlQ?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "韓国政府、AIエージェントの開発・流通・活用のオープン型プラットフォームを公開…Kakao・Nol Universeが参加 BigGo ファイナンス",
+   "categories": [
+    "biz",
+    "genai",
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:26+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "c006b60dd3f28e81",
+   "title": "AIエージェント495万超が稼働中 AIが自ら仕事をこなす時代に",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HbC1zRThORFcxS2xISlFOMmVCaDN3Q0lzVWliRXMyTVhjQ09iZnljYnZzMi1wSHBxTy1TYWZ1cGdHajhnUXdyQko2c2ZkMl9GWlhLT2xQTlU3T09EV0dDY0JGS2NBUzlT?oc=5",
+   "source": "人民網日本語版",
+   "summary": "AIエージェント495万超が稼働中 AIが自ら仕事をこなす時代に 人民網日本語版",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:11+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "19d2890a12e42cc3",
+   "title": "NEC、Anthropicの「Claude Code」でシステム刷新 工程7割削減へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80RmZZTnN5NF9OY0tRdm1yOVh4R0tDVjRrTnpldTFXbDBUZ0tMQTFYQlpadDVrVDk0OHdiTzZFTGkydE1uUXVTNm1QbGZjTVp6eUNMczBQeVUybGRqNmt5ckcwU1Jjc2QyVktUaDRPbmdNUlBk?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "NEC、Anthropicの「Claude Code」でシステム刷新 工程7割削減へ BigGo ファイナンス",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:05+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "f5b0171fd9f27531",
+   "title": "サードウェーブ、印ムルガッパ傘下企業と戦略的協業に関するMOU締結 共同AI能力開発センター設立や人材育成を検討",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NUzVpSHZaVk44dkczQkxSSWhZeC1KN0F2S1B5SUZiUVZfTW1uRWtjOTJHT3o0M25MY0I1aHlzNjVaQXZvMkg5eGFYdDgyeFRqWjFscWpNaUdiWGszOEZQMUZjSQ?oc=5",
+   "source": "株式会社インプレス",
+   "summary": "サードウェーブ、印ムルガッパ傘下企業と戦略的協業に関するMOU締結 共同AI能力開発センター設立や人材育成を検討 株式会社インプレス",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:00+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "dd8697f4e6651b76",
+   "title": "新東通信、「スキンケア商品選択における生成AIの利用実態調査」を実施",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sMjk2S2JnWEhKazQxQmd0UFN4eGoxSy1YWHNhelpINUs1YmhpbEt3QXVNbnVHNWN5OXY0U014Q09WSURnUEd1bEpTemZwM3VqT011bW1USG5NZ1QxWU9mNWRLQ2pkV2dUNFE?oc=5",
+   "source": "PR TIMES",
+   "summary": "新東通信、「スキンケア商品選択における生成AIの利用実態調査」を実施 PR TIMES",
+   "categories": [
+    "genai"
+   ],
+   "type": "release",
+   "published": "2026-12-04T15:00+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "株式会社新東通信"
+  },
+  {
+   "id": "57e866223920943d",
+   "title": "AICX協会、「AIエージェント人材基準 v1.0」を公開",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FLURUaVQxNkl2T3BjZnUweGFhSUdxeHlYSzZWMHJEazhveW83NnZFTWpaMC1iWjd3QnI3eTRCNEhCSVlsYU1Pb1BrelZJYmpTR1hDX0RFUkE0WE1WMHpROHlETTFROEltQ2c?oc=5",
+   "source": "PR TIMES",
+   "summary": "AICX協会、「AIエージェント人材基準 v1.0」を公開 PR TIMES",
+   "categories": [
+    "genai"
+   ],
+   "type": "release",
+   "published": "2026-12-04T15:00+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "一般社団法人AICX協会"
+  },
+  {
+   "id": "de0e3e72e9037fd1",
+   "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+   "source": "ITmedia AI+",
+   "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。",
+   "categories": [
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T15:00+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "9ce57e62d339036c",
+   "title": "Google、医療AI「MedGemma 2」を発表 院内サーバーや端末で動作",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZXNlbFJTRnhyVkNuWWtGRGlPbVhLNk5TNTN4ZDBLOWE4c25xY3JuRHRaWHJIelpZTG5TRlZmUHJmeFRmVXJZWW5lSi1sWEY5eG5sLThzWW5ueVhYaU9PNVVIYU8zQXgzX1hBcjFoMG85clFMaXRSdk42TkxnWnZTMVZJbjVZMmYyWVl1Z3BWd3llZ2JCRXJqWXB4dWJ6S1FYTDBGZ3JjZkJEWUE5UUZoX0EzTVptQWJV?oc=5",
+   "source": "디지털투데이",
+   "summary": "Google、医療AI「MedGemma 2」を発表 院内サーバーや端末で動作 디지털투데이",
+   "categories": [
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:53+09:00",
+   "via": "Googleニュース「AI 規制・法律」"
+  },
+  {
+   "id": "93ee84da0ff9890a",
+   "title": "【速報】日経平均株価 一時6万円割れ オープンAI報道で半導体株に売り",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sU2N1WEE2NmMtc0NSTzlxOVYwMEhWLWRFeWNuUDhwMUtUZm13bl9zb2ZZbnd0a0I2cDF1dTdBTW5GaW5sdXFsazhXenpTZm1ZLVFWUC01cmE2aFFHRTlXMVg3c2FUWmEzaFdJX0tZWjZhdw?oc=5",
+   "source": "テレ朝NEWS",
+   "summary": "【速報】日経平均株価 一時6万円割れ オープンAI報道で半導体株に売り テレ朝NEWS",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:50+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "80f6302bc9474606",
+   "title": "NEC、「Claude Code」を使ったモダナイゼーションサービスを開始",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMTV9yam5mOW5vcndJd1pnUzhxSUV4Tzl6dUQ2MjBMSmFfNWtjSGJZUldPUXpkTF9SaWtQdFBqZkVfZmRHRDU1X1A1TTI5ZEUwdWUw?oc=5",
+   "source": "ZDNET Japan",
+   "summary": "NEC、「Claude Code」を使ったモダナイゼーションサービスを開始 ZDNET Japan",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:49+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "cacacbf91c1f41cd",
+   "title": "SalesforceとOpenAI、「ChatGPTforce」発表 ChatGPTでCRM操作",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4c055OXNfWkt6MUFnOElWclJnWTBHdVZ0ZGtiNFMwVEFwR1dUZjduRzhTYVVzbFRBcVVHcjV1ajRNX21xMWJFVlU3c05EaWU1?oc=5",
+   "source": "Biz/Zine",
+   "summary": "SalesforceとOpenAI、「ChatGPTforce」発表 ChatGPTでCRM操作 Biz/Zine",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:45+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "edf3fd8c7ab19eba",
+   "title": "フェデックス調査／日本の中小企業、繁忙期の成長分野に半導体・AIを期待",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XTmxpbUZLQlBqMUlaS1BhSVlac1ZCRU1zbDFJaXlQdTJNNlNMaVo3YUxEVklSVU5PanlwRHg3bFdRblZlS2x1a3U0cHpkeDZLaDZjaA?oc=5",
+   "source": "物流ニュースのLNEWS",
+   "summary": "フェデックス調査／日本の中小企業、繁忙期の成長分野に半導体・AIを期待 物流ニュースのLNEWS",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:38+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "6c7d9f68ac9b23f4",
+   "title": "SalesforceとOpenAI「ChatGPTforce」発表 ChatGPTからCRM操作可能",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sakJLbG15WUVnX2hYOVFvamM4bXVvVFNXTWhnbEprem5xWlBVMkxSbU9fMDdsUzlPTXl1R2pWV0JyYWhpemx5a1BWZVhCeExESElfMktn?oc=5",
+   "source": "EnterpriseZine",
+   "summary": "SalesforceとOpenAI「ChatGPTforce」発表 ChatGPTからCRM操作可能 EnterpriseZine",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:30+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "4a674df9ffb0e6d6",
+   "title": "AI社員は「業務基盤」から育つ ServiceNowに見る導入・管理の要点",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52TmRBSGdZYTE5M3ZxOXBjQUZhRkpnTTF6T2RZdlVwbnllN2NDVm9FNzVIamZKUS1aeXhGNTZqTjR3eVQ1Zy1ReHRzTVp6YTdROWcw?oc=5",
+   "source": "ビジネスネットワーク",
+   "summary": "AI社員は「業務基盤」から育つ ServiceNowに見る導入・管理の要点 ビジネスネットワーク",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:27+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "0a5b25c799b6f40b",
+   "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTk5REFEbDh1MVN2SWNOUENSamJjSlJVS3djWEVvWTB4RHBOXzJkLWViV2tDOWZpYXBLenV5VlNYc0VkWVYwWmZzZl9CczFtODNvejFDMlg0cndIMFlyMkNpWS1xT2NKdldpYWRUbWJhd1J0eUEtdUF0dEptekN4VXBqUUlaQnF0UDJRU0xDZ1o?oc=5",
+   "source": "Salesforce",
+   "summary": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに Salesforce",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:20+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "6667676b4ec8085e",
+   "title": "業務AI「AWS Quick」にオフィスソフト機能追加、AIとの共同編集軸にMS対抗",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12213/",
+   "source": "日経クロステック",
+   "summary": "米アマゾン・ウェブ・サービス（AWS）は、業務向けAIサービス「AWS Quick」にオフィスソフト機能を追加する。各ツール上でユーザー企業の複数の従業員やAIエージェントが同じファイルを共同編集する機能を訴求し、オフィスソフト市場で米マイクロソフトに挑む。",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:20+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "e8a61af4b6c217a0",
+   "title": "バンダイナムコHD株が下げ幅縮小 AI・半導体株から資金シフト",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ialhVc3JnTXlxVk9CZVJTSXJtRGQ1VU1ZVDFEZ3EzbWppNjFnY1FrTWVIV0ZTblEtcnROZkxGQlM3S1BCb1UzSEV3UFFBdjZrR24wUG1leGdheDBwT2Q4YS1MLWVXU2xyNy1aYQ?oc=5",
+   "source": "日本経済新聞",
+   "summary": "バンダイナムコHD株が下げ幅縮小 AI・半導体株から資金シフト 日本経済新聞",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:17+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "0e3ff65db5b33da2",
+   "title": "株式会社if、「AIエージェント博 2026」に出展──AIエージェントの導入から社内への定着までを支える「if AI Partner」を紹介",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zQU53cElTa2MyX1VGLU5DMzFVMmVFenR4VjlRS2JWN0VsNHFZSVEtUGR2NGNGZHZFcjMxRnp4VzBnZUM5VDYxd1pnb1FGYmtjdWdsRWtUSnRnT3JSVWpMbFdYeDc1SjliRkE?oc=5",
+   "source": "PR TIMES",
+   "summary": "株式会社if、「AIエージェント博 2026」に出展──AIエージェントの導入から社内への定着までを支える「if AI Partner」を紹介 PR TIMES",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "release",
+   "published": "2026-12-04T14:10+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "株式会社if"
+  },
+  {
+   "id": "9bb1b0d30c8f597f",
+   "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BaFpxcVI4WTYtN1Z5bFFvRWFsSUVmRm9HWmlsLWVIQW1qQ2dsbWlpZVVsZl93eE5WQ3k0SVFOTmtkdkRoQ3lYZ2dtSzFOcU9heE1OUENrMFY4c1RzVk00?oc=5",
+   "source": "GIGAZINE",
+   "summary": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能 GIGAZINE",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:05+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "9211c05fd3adcc7c",
+   "title": "Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BUkE4V04tazI0N3VCenQzWnQyU1hFTzZzV1BJNXg5VmN2c1ZRU3dwTTNsTElPNHVkODZIb3hxNldSZEdqZlRaVVhiQkVQaHJEZkFkeVY1UnAyeUwwdWc?oc=5",
+   "source": "NEC",
+   "summary": "Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始 NEC",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:03+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "e0b419db3a15243f",
+   "title": "MagicPod、AIエージェントにテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開。Claude Code、Codex、Grok Buildなどに対応",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KWEpTVnlkeHVJQVBBV2o1MkxPX1NhVXdzSUtPOUtxcmJUVElTMFRnbDNRLWxaVjdJaENhaWR4WEI4MC1FOVlFMS11OXNQc0pyMlpSOE5vNFZLS0xKX3FLV1U2VWttRmJTc0E?oc=5",
+   "source": "PR TIMES",
+   "summary": "MagicPod、AIエージェントにテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開。Claude Code、Codex、Grok Buildなどに対応 PR TIMES",
+   "categories": [
+    "genai"
+   ],
+   "type": "release",
+   "published": "2026-12-04T14:00+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "株式会社MagicPod"
+  },
+  {
+   "id": "09a48f810e4a41d1",
+   "title": "【多様性摩擦×生成AI 実態調査】「上司や同僚より先に、まずAIに聞く」AI相談者の7割超が経験。AI利用の普及による、職場の人間関係の変化",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZZlU4akN6N0ZlZzlGRzJJclVQTG93aVdzUjQ2bWl3akFNNTNybDhWeFMwTlIxaXVsY2xab3lPVlEwUGdSeGRobF9IUTBIRkVLbVllYWJOZlZUNzJJaDVmWElCcDNkUW01emc?oc=5",
+   "source": "PR TIMES",
+   "summary": "【多様性摩擦×生成AI 実態調査】「上司や同僚より先に、まずAIに聞く」AI相談者の7割超が経験。AI利用の普及による、職場の人間関係の変化 PR TIMES",
+   "categories": [
+    "genai"
+   ],
+   "type": "release",
+   "published": "2026-12-04T14:00+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "アイディール・リーダーズ株式会社"
+  },
+  {
+   "id": "9987b7cfc1ecea42",
+   "title": "Claris、「Claris FileMaker」で AI エージェント型開発の開発者プレビューを提供開始 〜世界数百万人が利用するプラットフォームでカスタム App 構築を加速〜",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyWnhoVEJ2bmZxN0FTejE2YXY0TlN5dmMzZktsRjZVQ0ZVdTVOQ3RIdUQ4VjJYaXZpY0thWXBEN2w1X1dpSUdYNHVLdnpFdjhIbVZxM0tqaEN4UzBJbk5pVy1mQnNwUmE2VXc?oc=5",
+   "source": "PR TIMES",
+   "summary": "Claris、「Claris FileMaker」で AI エージェント型開発の開発者プレビューを提供開始 〜世界数百万人が利用するプラットフォームでカスタム App 構築を加速〜 PR TIMES",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "release",
+   "published": "2026-12-04T14:00+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "Claris International Inc."
+  },
+  {
+   "id": "786e5ec99ba6a463",
+   "title": "OpenAIの売上成長が急失速、台湾株は一時800ポイント超下落、AI関連銘柄が全面安",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IVXUxM2U5RGNUVkxwcGlJOGxPSUd6cmZvNHdsZTFkVkFBc3ZaRUpRMHZXdjlWR0gyTDkwOVlVUjcweThiVU5ZUDhzZGtqTXZ4cWF1NWVFRVowMkFWMVdtR1NRQmVwOTdzNE1QZ0FmOG1zYWxW?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "OpenAIの売上成長が急失速、台湾株は一時800ポイント超下落、AI関連銘柄が全面安 BigGo ファイナンス",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:55+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "fe477d9e27a425be",
+   "title": "【速報】日経平均株価 午後に下げ幅拡大 オープンAI報道で半導体株に売り（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85bDhaVTBlMGZTQ3pZS2dRLVRsQWV5bnFUMmZIWF85T3BGYkZsYWxmMGg0dFlvQUhIRVdYVzBzbVZ1bC10aGNaRS14WTNTQU1qZGFXbmRoSkp2RGlxeDMtWHNoRzBQRWl0N3RXdHpMQXlTeEExbnNHdzR2M1VRN0k?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "【速報】日経平均株価 午後に下げ幅拡大 オープンAI報道で半導体株に売り（テレビ朝日系（ANN）） Yahoo!ニュース",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:30+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "d58469142a65a85e",
+   "title": "日経平均が後場急落、オープンＡＩ不振報道とトランプ氏発言で半導体株に売り(ウエルスアドバイザー)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWtCUmdsTmlhNUpvZEZUTGdCZjRxVENXNzREOUkzMG5heEUxaUgwTWlHeWtraVZfTFo3Ymx2OVl4cDNQb0dlM2lqQjBETzU1QmNFblhna28wSjhDbEJwZzhPaUMzRTRTRWFOc2p2ZnF6bndRMS14U2l3bm1VV0lhYmM0bjdEeTQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "日経平均が後場急落、オープンＡＩ不振報道とトランプ氏発言で半導体株に売り(ウエルスアドバイザー) Yahoo!ファイナンス",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:28+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "36958f449b6efa68",
+   "title": "Meta、ラベルのないAIコンテンツをおすすめ非表示に",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161981.html",
+   "source": "Impress Watch",
+   "summary": "Metaは2日(米国時間)、InstagramとFacebookにおいて、AI生成であることを示すラベルが付いていないリアルなAI生成コンテンツを、おすすめ表示の対象外とする取り組みを開始した。場合により、こうしたコンテンツを投稿するユーザーのプロフィールも対象外とする。",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:16+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "4f77438d03b2df7a",
+   "title": "「人手不足が続く中、AIの活用は不可欠」高知県内企業の社長らが「AIツール」操作を体験（テレビ高知）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpb0hGdjZ3RXVhSXJjYjFUNjRBVWVsQXBaVWNvckpuZThDZEh3dEVTZGlndDZoOE02TUdkb3BnT0E4Y08zSmRQd1F0RElOczlIcGM4RmlscnBhNzFXN0dTV1ZMUGN5MWs0TXZXb24weVRSU19zYTd6UG43ZTJ2YTA?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「人手不足が続く中、AIの活用は不可欠」高知県内企業の社長らが「AIツール」操作を体験（テレビ高知） Yahoo!ニュース",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:13+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "461807730dc5f2ef",
+   "title": "オープンAI、「ChatGPT」の有料ユーザー1億人超に＝報道（あたらしい経済）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95dzgyNFdhelhDcTRDOWZkTGdweTktTGRaam8tTFJMYkxsZGg4UGNBN1lRMVhjOHI2UWdKT3pMUWtkUXAxMkM4X1hqdUstQm5TVGtUb1RiNHdUZ3BUOXFKTV9XbnNPZGZFOGIwa2JKMzFrZUZlZGJKdmg5N1NQRHc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "オープンAI、「ChatGPT」の有料ユーザー1億人超に＝報道（あたらしい経済） Yahoo!ニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:10+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "20b91314961afab9",
+   "title": "freee、第2回中小企業のAI活用に関する意識調査を公開",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5QTFVBbVczVHU5Z0RnUEpldjZHellEU1FnWWNaUGxGSmRLX05uWXBVUTNJaG1Vb2w4ZHVvQmdqODFjNU0?oc=5",
+   "source": "Digital PR Platform",
+   "summary": "freee、第2回中小企業のAI活用に関する意識調査を公開 Digital PR Platform",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:04+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "d58da821bab24ac7",
+   "title": "2027年、企業を脅かすのは自社のAIエージェント？ 専門家が5つのセキュリティ予測",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkWU9fdVdSTlFtRmc3ZzY4d3k2NEhvZzlaWEJxcGx4Nm1YcUozUzBRdmhYSWZRdTVlRm4yZUhvRFBFZnRrTE1CTlJYbndReWtQQlhLN2k5QU9nREU1NFJvbEdVVWhhQUR5?oc=5",
+   "source": "マイナビニュース",
+   "summary": "2027年、企業を脅かすのは自社のAIエージェント？ 専門家が5つのセキュリティ予測 マイナビニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:03+09:00",
+   "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "2f9bafc72a7d68c5",
+   "title": "東芝、知財管理サービスに生成AIとの対話でアイデア創出を支援する新機能を追加：知財ニュース",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWkZTb3JlNUVScXI0eUY4WGFpMEE0ZkJOck91b3VYZ2FKcWQyQVc1WjVxYk5Ielc3aE93NzMzQWU5N3A4MGlWdnlMZXh4Q25RdXF6aWVoWl9CUzdsa3hOWkdXODliTEhIbnNZWDByNA?oc=5",
+   "source": "MONOist",
+   "summary": "東芝、知財管理サービスに生成AIとの対話でアイデア創出を支援する新機能を追加：知財ニュース MONOist",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:00+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "4aa344b684a6968a",
+   "title": "AI活用が進んでも成果につながらないのはなぜか？ 組織を変えるリーダーに求められる「三つの役割」",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lOGc4RF90WC02dS13c0NGRVJKZzVBUkZPMkNjRjllckVRbFUtUUg2TmFMWHA3NVNPVDJsTVFsUWF2RDJPLW0zWS04Z3EwZEQ3bkE?oc=5",
+   "source": "DIAMOND ハーバード・ビジネス・レビュー",
+   "summary": "AI活用が進んでも成果につながらないのはなぜか？ 組織を変えるリーダーに求められる「三つの役割」 DIAMOND ハーバード・ビジネス・レビュー",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T13:00+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "cda97525e236392c",
+   "title": "博報堂 生活者発想技術研究所「生成AIアウトプット物受容性調査」",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwYXBVNTJYa3B6UmV1MGgyU2Z3eVZ4SXdLNnZIYjJTVTF6RXVYNVNVQ1hSR0x3TzljSnZza2NTLW5KRjc4QjJ6bVptUTZlWFYxY1R0VGxBaHd1YUJ1aHo1QlVmRlBjVlJPRHc?oc=5",
+   "source": "PR TIMES",
+   "summary": "博報堂 生活者発想技術研究所「生成AIアウトプット物受容性調査」 PR TIMES",
+   "categories": [
+    "genai",
+    "tech"
+   ],
+   "type": "release",
+   "published": "2026-12-04T13:00+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "株式会社博報堂"
+  },
+  {
+   "id": "2332904c38711464",
+   "title": "「Voice AI Agent 導入支援サービス for Amazon Connect」を『日経トレンディ』に広告(PR)掲載しました",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EczJlVFp6djZKc3g5LVhlRi1iejZzNkNPUFdGcnplZVRMczZ3ZWlPZlF4UU9MbmhuZFMzTnhPTXBHT1RPcURLVzFQd2FnaVQ3cmhSZzluZGtid2ZaRnpkVG5EV05uNjVZR3c?oc=5",
+   "source": "PR TIMES",
+   "summary": "「Voice AI Agent 導入支援サービス for Amazon Connect」を『日経トレンディ』に広告(PR)掲載しました PR TIMES",
+   "categories": [
+    "biz"
+   ],
+   "type": "release",
+   "published": "2026-12-04T13:00+09:00",
+   "via": "PR TIMES（AI）",
+   "company": "PCIソリューションズ株式会社"
+  },
+  {
+   "id": "d3e532990794ac5a",
+   "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+   "source": "ITmedia AI+",
+   "summary": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:49+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "8609f45dd6f4740d",
+   "title": "エヌビディアのフアンCEO、AIチップが中国に密輸されたと証言 米上院公聴会",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlN0NoOXpRM3VuR1loM3oxa3B0OE5SeWtpMmEwaE5Fc3VaTGJlc0tzd19PTnNEY3RvU2NaX29TN0tDMEF6Y25GVmk4TEp2cG5idFlmVDZQWnhGbkFyX1d6eNIBZkFVX3lxTFBSM0ludkNPazdJX1NXMDB0R0g0RkhwNkJSWHlDZ3RvUnIzY0pVUkxxWk1ZUE05UmxVMG5QcG1oVWFBTzZuZjFfS3ROVE1FMkc2UHlaeU5mamQ5OFFERkJhSGNsSlRsdw?oc=5",
+   "source": "BBC",
+   "summary": "エヌビディアのフアンCEO、AIチップが中国に密輸されたと証言 米上院公聴会 BBC",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:42+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "a1864097d8f9efd4",
+   "title": "【ウィブル証券】日本初 生成AIとの対話から注文執行可能に",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4aUlhUk8zZmRLSFdGOHV4anNVWElsSjhjTm1VbXFDaTVqblVDZ25vRGtfd3VqRjYzbG5VU09MMWY3WC1Na2VqOXEwXzJTeGd5RFR5Z1ZORGVOc1MwWmdoUnVB?oc=5",
+   "source": "株探",
+   "summary": "【ウィブル証券】日本初 生成AIとの対話から注文執行可能に 株探",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:35+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "71f89ce5d61b7f48",
+   "title": "メルセデスベンツ、MetaのAIグラス連携を来年初めから提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xVUxxejJ4TTVkb0hnNlI0X2F5RWp5ZzNXRXQ4OG1Na0hsbUVMcWxLaUNfcWNYbTFQMXJGV1dHd1Fjb3h5NXo3Uk42QzV6SHNYdEtvLWVhd1Z5MmtLQklwLVFKeE9BZw?oc=5",
+   "source": "Mogura VR",
+   "summary": "メルセデスベンツ、MetaのAIグラス連携を来年初めから提供開始 Mogura VR",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:33+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "4f1d4f477ac4d77a",
+   "title": "OpenAIやグーグルなど9社、耐量子暗号への移行加速を支持する共同声明（あたらしい経済）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sMDJQTjRvb2FTejRZQWs3TjBIcm9nT3NzaDBLZXEwSjAxb2NhcjY1eTRUb0xLYko5ZWlXX1VzV01aaFoxMHN0YnhhdEppbDJBd1p3TDNXZlVSM2J5ekhCSzFER3h6aktxMkZWbWp6UklfOVZ3MkE1VzFTVDJsbE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "OpenAIやグーグルなど9社、耐量子暗号への移行加速を支持する共同声明（あたらしい経済） Yahoo!ニュース",
+   "categories": [
+    "genai",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:30+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "52fc9412aa79d938",
+   "title": "博報堂、生活者の潜在的な欲求を探るAIエージェント開発 - 対話から商品を提案",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWWlI2cnUzWFFVNDUtVHZkVnRraDdpWmdwLXJXWEhjMFRqVEZoSWVoemdfSmJQUVhRX2kyNGxvNmROZ3RGWDctXzhVVk5LV3hhcXZLQ0dJLU5FRGFPMXR5S3RsdlFVdGpz?oc=5",
+   "source": "マイナビニュース",
+   "summary": "博報堂、生活者の潜在的な欲求を探るAIエージェント開発 - 対話から商品を提案 マイナビニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:30+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
   {
    "id": "758c2c4fdf5b61e3",
    "title": "『VIVANT』の生成AI活用、TBSの3人が明かした舞台裏「AIはガチャ」【The Beyond Series: The Next Canvas】（GAME Watch）",
@@ -69,6 +1257,45 @@
    "type": "news",
    "published": "2026-12-04T12:15+09:00",
    "via": "Impress Watch"
+  },
+  {
+   "id": "a656bf7ec3641824",
+   "title": "オープンAI、年終盤の増収策で苦戦 社内目標に届かず",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjVxMHBRYmRYWHFuRUU4S2Q3ZXpQVmN6Y2xZX3J5OVFfaHk1aWhjOFpNNW5yVllhdXpPZlE0eWFZQVBqbjVuQmJsODE4cFRfNGtoRkg4bzA2TUJTTGtCVWI1cm1KX0ZTTXRmWTBmYk56NkV2RDdRUlhDSFoyc19PTVpZbExvZmtuR0tneTVRcWpCcnJYcFZ1RlhMUGFURkJ6TEl0ZlBSTQ?oc=5",
+   "source": "WSJ",
+   "summary": "オープンAI、年終盤の増収策で苦戦 社内目標に届かず WSJ",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:12+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "c51ed9bfb532adc8",
+   "title": "OpenAI、第4四半期売上高が計画未達の見通し GPT-6.2が伸び悩みで減速",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcnBpZU93emE2VS1DWGlqMjVVRjZQUmlJY05PN2FTUWw1SF92U2p0UnhWX1NaNmU2Z2g5Y3RxZkJKS0JaOUZ5UmVUY19LOGdxbHdTZGNobkRoSVhJV2ljVXc2dTFHU3pQSDF0RnQ1dFFSYkNwWDVLa08xMEhjdTJ6MVBMSmFpcUpmUlZpVXJyZnh0MS0zaE5RdnZUYmRjOFBkWHUyLTRBLVQ1WmlwYzJoejNXS3MtR0ZGbFZNRG9YMXZ6bUFBa21XWWJTbDg?oc=5",
+   "source": "디지털투데이",
+   "summary": "OpenAI、第4四半期売上高が計画未達の見通し GPT-6.2が伸び悩みで減速 디지털투데이",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:12+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
+   "id": "e295fed4e42ba56f",
+   "title": "株価 6万円割れ AI・半導体関連銘柄を中心に売り注文",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSVA2QkNJdlB1NUVrYUpZZG1MemVqUVh1MHptNUJ1M2h2VlQxazVKVFpFS255bG9DdENNMFp4X3BkcVhpbjhaa21lRGNZcWhOUkhvTmRTYUItbDFmbTdz?oc=5",
+   "source": "NHKニュース",
+   "summary": "株価 6万円割れ AI・半導体関連銘柄を中心に売り注文 NHKニュース",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:08+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
   },
   {
    "id": "74d50a131e80be17",
@@ -141,6 +1368,19 @@
    "via": "ASCII.jp"
   },
   {
+   "id": "3bcce1f3182eca53",
+   "title": "荒木法律事務所、6法域に対応するAIガバナンス支援を2027年3月開始",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nSkpjYTdINmhyWGc5UzFxeUpLQ2lpYmkxdXpWTGlsTEZiOGJyOUllSDAyZzNtcnkwZGpGOFJYUUZlZXNOLWw0?oc=5",
+   "source": "Dellows News",
+   "summary": "荒木法律事務所、6法域に対応するAIガバナンス支援を2027年3月開始 Dellows News",
+   "categories": [
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-04T12:00+09:00",
+   "via": "Googleニュース「AI 規制・法律」"
+  },
+  {
    "id": "ef010c9a2042402d",
    "title": "AI モード「Gemini 4 Neon」導入",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4VUZwQ010MTl0MUd3dE5QcmdodXh5X1FxOEFPTHU0cUFZcGVwcGJZaHFTWFN3S05rRDZxamFzaTljMGkyZl9yWjA1bU92MWdhVEtKSDJwTFJxZnU2SzZmUExSckVKdktnSVB3UUcxV2FmVC0tR3BHdkhXNA?oc=5",
@@ -155,6 +1395,19 @@
    "via": "Googleニュース「Claude・Gemini」"
   },
   {
+   "id": "fcea76098acb102d",
+   "title": "OpenAIが売上高増に苦戦、年換算では500億ドルとほぼ横ばい－WSJ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkRqeXRxc2FrMXh0NGl2NXdJMDdRQnF4XzV1VndON0pPQlVhNy16eXVIVTdIYjVoZWVNc0hnSTkxT1BWNHc0c0ZZa1dIR3NSejRxb3o0bFA2bUlEcFNpQlo5QlBXeDFGbGZrVHMxd0FZd2Vhbll3RUNmNnhwWWE5NDhSRVZ5Um9NVFRPWnN3?oc=5",
+   "source": "Bloomberg.com",
+   "summary": "OpenAIが売上高増に苦戦、年換算では500億ドルとほぼ横ばい－WSJ Bloomberg.com",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:57+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
    "id": "ede8349780e399b8",
    "title": "SlackでAI同士が仕事を始めた…OpenAIアルトマン氏が語る「仮想の同僚」と職場の変化",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53NG10cl9GbVZEM3RVTGk5Q3J5WTJ4eHJfdWRGLVJHUHB2QmxYbFItUlNHS3JObDNrcUFTYnRKbUloempZRVNyNjRHN2hfMi1PUGtn?oc=5",
@@ -166,6 +1419,19 @@
    "type": "news",
    "published": "2026-12-04T11:55+09:00",
    "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
+   "id": "9d78709bea3c40b9",
+   "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り 日本経済新聞",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:55+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
   },
   {
    "id": "94a676b2cd176499",
@@ -329,6 +1595,19 @@
    "company": "株式会社ソラスト"
   },
   {
+   "id": "eeb9f60873accfba",
+   "title": "NTTPC、AI利用拡大の通信需要に対応する10Gbpsの法人向けネットワーク",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OQ3BnLWZmZER3RklvSzJVR3ZUNnBJaFpMeGM3VERDVU9NelA0N1Bzb0lNTUxiOTBBRDdfbDR4di1IMDZzZDAxOG85T0p2VU0tVnI3dmFEM3RLdFlBb2VQbzB0dw?oc=5",
+   "source": "株式会社インプレス",
+   "summary": "NTTPC、AI利用拡大の通信需要に対応する10Gbpsの法人向けネットワーク 株式会社インプレス",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:27+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
    "id": "24db86ab09fdf179",
    "title": "警視庁「特別捜査官等研究会」に Google Cloud が登壇──捜査・業務を変革する AI エージェントと最前線の脅威インテリジェンス",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ3FLZFMtbTJmRnZYSk9udnF6c1RKS1AyRXpwdm42enN0TVFrS3lNMHZsbXV1Z1lLSENPMUMxcndZUWVtVWRPdm43YmlUWjJoZDEtWTh5cV9PSE8zcnlyZlE5NEZNVWhERmZkRy1LWFh5TFFZdHdxNzhxMk9RYmFtOEI1cHJhWnRnY2NDcDNfbk1mM0dlTU5tcWhQMG44VUFuRHI2T09UUHRsbzU2YVB2MGxMLUtrVHhHbElmekV4YWFBUW1PYW9wR3ZJWW42Uk5hREl3dEVtTEtpQm51Nmc?oc=5",
@@ -343,6 +1622,19 @@
    "via": "Googleニュース「生成AI」"
   },
   {
+   "id": "73f1646be497b519",
+   "title": "中国テック株急落、NVIDIA騒動で見えたAIバブルの死角",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HNDZycjFuRDhhZmRObzkxa1R5X3hmZEFnMy16TDVsUC1xLUNjY3VwWl8zYWwwVEFBMlMxd3U0S1d5NnN4N2FQSW4xQ3lZR2R3TE1xRmkwQndBZlNlV04tQ3FROGJlT0MwMHBOUg?oc=5",
+   "source": "日本経済新聞",
+   "summary": "中国テック株急落、NVIDIA騒動で見えたAIバブルの死角 日本経済新聞",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:12+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
    "id": "d68e1b539802649f",
    "title": "写真が“AI生成ではない”と証明するソニー「Camera Verify」（デジカメ Watch）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01VHgwVGRiQ2E3M1dlNVNzV0JQcUdkTmhFZ251SmFGaE51QjZrcUJMN0hjNlZBRjBXTUtWdVh1SEVLQ2hHNDFMeGJMQ0lCMFFsR244Xy1VNEdpNGY1aE13ZHE4enprSHltd3ZPN2xLNmkzeXhWX1NHYUJDSEd4czg?oc=5",
@@ -354,6 +1646,19 @@
    "type": "news",
    "published": "2026-12-04T11:03+09:00",
    "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "32ef4f9b191b65da",
+   "title": "「脳科学×AI」で企業経営に新たな視点をインフィニットマインドが「Brain Science for Business」を提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xSjJiMEZBN2dWTVkxMWljNjdfb0Y2U3U2NUxTRnJMcXZiQU5SSlVWVGdQQ3d1LW9PczVhMTRFM09vcUpMVEx0UTl2RGlMWS1ILVZ5bll3?oc=5",
+   "source": "西日本新聞me",
+   "summary": "「脳科学×AI」で企業経営に新たな視点をインフィニットマインドが「Brain Science for Business」を提供開始 西日本新聞me",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:03+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
   },
   {
    "id": "d4ce73d27e6f268c",
@@ -798,9 +2103,10 @@
    "categories": [
     "biz"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-04T10:10+09:00",
-   "via": "ASCII.jp"
+   "via": "ASCII.jp",
+   "company": "株式会社Welle"
   },
   {
    "id": "b3333a003d6f07f4",
@@ -823,6 +2129,20 @@
    "summary": "Claude Code開発責任者が寄稿：AIエージェントの限界は委託側の野心で決まる BigGo ファイナンス",
    "categories": [
     "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T10:05+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "4eccb6eb572942b9",
+   "title": "NSA、OpenAIとAnthropicに暗号研究の一時停止要請か ビットコイン急落の裏で進む「AI×暗号」の緊張",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aMGVwRXJWLXhKM3NoaUEycnh2LVdONko0RlJpVU9lWW14aTAxbXFPd1RWTXBhQW1Vb2YxVGtyS2xpdXZ1VVA3c0V2T3lMUGlQc2dGZzVWcjJEaHNJWWNtYmlkMmEzZDZsa1ZDV29nTmFiVUcx?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "NSA、OpenAIとAnthropicに暗号研究の一時停止要請か ビットコイン急落の裏で進む「AI×暗号」の緊張 BigGo ファイナンス",
+   "categories": [
+    "genai",
+    "tech"
    ],
    "type": "news",
    "published": "2026-12-04T10:05+09:00",
@@ -913,6 +2233,32 @@
    "company": "Polimill株式会社"
   },
   {
+   "id": "45887a6354faec64",
+   "title": "AIに「相談」から「おまかせ」へ。Geminiと一緒に、挑戦の数を増やした2026年｜しおり｜複業キャリア部",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81S01DbllwS2N0a3lPSXRaUEl0N1ZGQ2F3aEJFWVZEMXNnRDNkS1U2clBoQXBkb3FuLXBr?oc=5",
+   "source": "Howl.Link",
+   "summary": "AIに「相談」から「おまかせ」へ。Geminiと一緒に、挑戦の数を増やした2026年｜しおり｜複業キャリア部 Howl.Link",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T10:00+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "86bb5cc43ee54a02",
+   "title": "名工大とQNX、SDV・フィジカルAI時代の組み込み人材育成で連携--RTOS教育をカリキュラム化",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52Nk56d2hKNVp2dXhTTkRwV0RiWHlVVU5YR3kzYUk0RG1neGtLR3VDX3ltdlFRd01yWHI4Z0F4MmhJSkh5QTZuNnBBbHJKWGMwRVBj?oc=5",
+   "source": "ZDNET Japan",
+   "summary": "名工大とQNX、SDV・フィジカルAI時代の組み込み人材育成で連携--RTOS教育をカリキュラム化 ZDNET Japan",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:54+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
    "id": "99f67d2fa0fda63f",
    "title": "見積書の社名・品番を伏せてから生成AIへ。Word・Excelのまま保存できる無料ツール「Bekito 伏せ字」を公開",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYzltYVV3ZXRRSEFsREcxRHZpeVRjZkp5Q25XOVJQdVg4Q3FucmIzVmlFVUpDQ0FzNlNleGtVU3BBbXpnRENLYWFESXBHalFZeWJYVmN6N1RNdVpYWkNKMnRKdmFxX2RmcVE?oc=5",
@@ -980,6 +2326,19 @@
    "via": "ITmedia AI+"
   },
   {
+   "id": "7b0860502f735b0a",
+   "title": "【日本市況】半年ぶり日経平均7日続伸、AI買い－円は対ドル161円前後",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jYWIyU3d6SlJGUWNNV0ljSUtPRnpBVXNOakdJSnQ5ZE91VWhWUXNFb2UwS2llMXhEc2R5NHVJZUFwaWltMHd4ZFNWSklQcWpxN1FwT1lFWTlQQm90d0VNMUF6aVZaY1owZzdEWE5KR3NIaEJBY0NV?oc=5",
+   "source": "Bloomberg.com",
+   "summary": "【日本市況】半年ぶり日経平均7日続伸、AI買い－円は対ドル161円前後 Bloomberg.com",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:30+09:00",
+   "via": "Googleニュース「ChatGPT・OpenAI」"
+  },
+  {
    "id": "0e7c803e1250ca2a",
    "title": "エヌビディア、電力消費を抑えるAIプラットフォームでデータセンターを「優良な電力網市民」として売り込む",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9INGFOMW1xY1UwOTJka1hZVjNnT3RCalRIU2VlRFhkMVVBVGdLMEZsaXp3SmlHa0oxTTluSTRlSC1YWTI0ekdRdXhjN1RPa3dBTmFrUUIwODFvMTViUU1rVG1rYmlIeVZpUHY0cjVZenExbEh4?oc=5",
@@ -1006,6 +2365,34 @@
    "via": "Googleニュース「AI 導入・活用」"
   },
   {
+   "id": "9ddae1425c80a08a",
+   "title": "AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明 AIによる「発見」が背景",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qc2VQQzdKaXlzSEEtcXdlWW5Za3htcy1wekswMDJGQU1wbGE0TE11Z2lJSVMwb25kNmw0Y2JtWUNmWGdFcU9RZm82d3BqWWRDdGxtM0JjWkNDM0dzajIwOGRuOHFnQ0k?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "summary": "AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明 AIによる「発見」が背景 テクノエッジ TechnoEdge",
+   "categories": [
+    "genai",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:19+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "201a8544f17c1a15",
+   "title": "第2回 YKK AP法務のAI活用 ─ Gemini Notebookで作るチャットボットと本気の若手育成",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Lb3pCZ0JjU0FENUEtUkZsUlkxOWZycE93R3lvWHBVWk12a3lrejExdjBBaHRQcUVWZ0NpajRtRkxCY2ZNTlRTUVZjaG1COGxsNGtDMGdpaw?oc=5",
+   "source": "BUSINESS LAWYERS",
+   "summary": "第2回 YKK AP法務のAI活用 ─ Gemini Notebookで作るチャットボットと本気の若手育成 BUSINESS LAWYERS",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:18+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
    "id": "12f99d9110a81469",
    "title": "27年卒学生、就職活動で AI を利用した学生は 84.9％ =マイナビ調べ=",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JRHUwU1JJanRJNkxXaEF2TGt0cGl1V0FLVlY3Z1B2OG5rY0N2cXl3eUlUcTZpc1Y1U1g4dFpRTmFjYXNSNTFXQlpfRDBxaXlfdENj?oc=5",
@@ -1030,6 +2417,19 @@
    "type": "news",
    "published": "2026-12-04T09:05+09:00",
    "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "1aaf51675e00e55d",
+   "title": "ZOZOに学ぶAI駆動開発、kintoneで育てた「AIが使えるデータ基盤」とは？",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fYVZrcnFKeTdGMVVJT3FVZ1FXMUpUM2haUHhuUTRHbXYyUlRxNS1fdXFjOTNtWHhWS2tCTmxDR1pPZG8wVXhIWGdZZ0Z6TUR2UWtWbUw0aFd5LTNUZmN4cXFzTzk2bkNr?oc=5",
+   "source": "マイナビニュース",
+   "summary": "ZOZOに学ぶAI駆動開発、kintoneで育てた「AIが使えるデータ基盤」とは？ マイナビニュース",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:05+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
   },
   {
    "id": "7757aebe827c20d9",
@@ -1112,6 +2512,20 @@
    "published": "2026-12-04T09:00+09:00",
    "via": "PR TIMES（AI）",
    "company": "一般社団法人AICX協会"
+  },
+  {
+   "id": "98f1696a7f2fbcde",
+   "title": "EC事業者のAI活用に関する法人アンケート調査を実施（2026年）",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JekZ4Zk1lVm5SN3lFMFprLTl1cEl3d0I1OUM3bHVuMExmd05Ua2pQcUk5NkpwM196TXZfcU5BV1dvSjdfZ1FRM1YtbEVaeVZlY2FENDlHVHFLR2o0TG5rOG13RUF5Zw?oc=5",
+   "source": "矢野経済研究所",
+   "summary": "EC事業者のAI活用に関する法人アンケート調査を実施（2026年） 矢野経済研究所",
+   "categories": [
+    "biz",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:00+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
   },
   {
    "id": "47072543d7c01e99",
@@ -1310,6 +2724,19 @@
    "type": "news",
    "published": "2026-12-04T08:00+09:00",
    "via": "ITmedia AI+"
+  },
+  {
+   "id": "02bb2c2d30f7a733",
+   "title": "Google、低遅延の音声モデル「Gemini 4 Live」と翻訳モデルを発表",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbWFscEZKRXhaTENDd2lZdnUxM2ZCZ3lVbGtxaGlaOEdmcFA2VjVHdVo4d013X1NxVWdPajk0Xy1iX0J3UWhXWG1adlZVQQ?oc=5",
+   "source": "CodeZine",
+   "summary": "Google、低遅延の音声モデル「Gemini 4 Live」と翻訳モデルを発表 CodeZine",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T08:00+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
   },
   {
    "id": "4eddb9652b8712de",
@@ -2052,6 +3479,19 @@
    "via": "Googleニュース「ChatGPT・OpenAI」"
   },
   {
+   "id": "ebfde523961c5b3a",
+   "title": "東洋建設/生成AIで粉じん判定/散水装置を自動制御",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IVmpWUldnV3JUYngwVy1DZFJQT3dhUDNuMlZ1OVZCcXVYaXctVnRzX2s1b0xYMnJHNFR6Ri0wSmFvenZCRGRscFBBajc2WGF6ZGtvU0lJZFk?oc=5",
+   "source": "建設通信新聞Digital",
+   "summary": "東洋建設/生成AIで粉じん判定/散水装置を自動制御 建設通信新聞Digital",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-04T04:55+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
    "id": "ab94772fd309c58e",
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcXMxWEg3Y09oT2ZWbEY2WVpCNWJ6WjhSOFMxTTY2a1pnTnd2ZWFGRUI4dmpscnBDZEtvdmlBOHY4NlRlU1hxVk5nVWdUNllOenZwQmdpbWFNMXdZcFBQdzJjMGpTdGJsY3NfcmdR?oc=5",
@@ -2070,6 +3510,19 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWQyUDNxWWJmS2J1clBuLUhiclc5MFZ5VVFBUS1vY0xUeFFXOXI4NklES3UwdnhzVU50aEpQTGlmYXFlOTgzc3UyOTIxV2ljdTJlM21uOGN6NDBzWDVidEhveHJ2ZzRlY2RyYnZmNUxtcXlwTEludEF5OFZ4M2Z5ekN0X1FPWVBjenM4NzdrR1FlejFGQnJ5RDZtdGlkcWZJRjF0NGZQWGo3U2FsNEpWY2NR?oc=5",
    "source": "WSJ",
    "summary": "波力発電で動くAIデータセンター、太平洋上に出現へ WSJ",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-04T04:42+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "1d1d724f3bd54953",
+   "title": "波力発電で動くAIデータセンター、太平洋上に出現へ | The Wall Street Journal発",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZZDV1ZjRPMFFHYnhOeUJocjFOTl9mWmpGemVUZERNcG5pUGlGNHNRY2FoLTBNYWJvRzZKTGhVdmNuYXp0MkRxZmE2YmE?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "波力発電で動くAIデータセンター、太平洋上に出現へ | The Wall Street Journal発 ダイヤモンド・オンライン",
    "categories": [
     "tech"
    ],
@@ -2608,6 +4061,19 @@
    "via": "Googleニュース「AI 半導体・エヌビディア」"
   },
   {
+   "id": "cfa584e41edaa774",
+   "title": "ＡＩデータセンター建設、欧州で反発拡大 電力消費や環境負荷に懸念",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XUzVwNXA0ODE3elJQUHdFQUNFSGhsUkgxNmdOR3JudGI4cUVGMVBBTGI3R01XWVJ6X19UYVc5SF90ZVpnLW83TWFydDR2SjU5eGdvNVBvWF9MV1FYa0JqLS00aUp6Zw?oc=5",
+   "source": "時事ドットコム",
+   "summary": "ＡＩデータセンター建設、欧州で反発拡大 電力消費や環境負荷に懸念 時事ドットコム",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-03T20:47+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
    "id": "9d481f3445a1d087",
    "title": "ラピダス、主力の高性能半導体の量産開始は28年度以降か AI向け [AIの時代]",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ROGtBaXFKNXB1dHRIbHJuZWNLZXZrRWl0aXE0eTJFbFdNRjc2bWkzemQySmlMYk4yZlZFWjdXSDNMYXp6cE9hRkpOUlFYV2owdmZ6aHNxTXhGQU1lblJ3N19BOENJUGc?oc=5",
@@ -2632,6 +4098,19 @@
    "type": "news",
    "published": "2026-12-03T20:03+09:00",
    "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "7a059a54417d16f0",
+   "title": "社員や部署が繋ぐ度に増えるAIエージェント。会社が知らない間に増え続け1万以上に。／ダイバーシティニュース 川崎裕一【1/31までの限定公開】",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hQmNNRDFHZEpZajg5ZW1qaG1lSUdLRWprbThWaUFRVGNrZlJWc3lvMFhwWDRPT25hbUI0S3d2QldJUEktc0NSaEpnWUdlZHM?oc=5",
+   "source": "グロービス学び放題",
+   "summary": "社員や部署が繋ぐ度に増えるAIエージェント。会社が知らない間に増え続け1万以上に。／ダイバーシティニュース 川崎裕一【1/31までの限定公開】 グロービス学び放題",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-03T20:01+09:00",
+   "via": "Googleニュース「AIエージェント」"
   },
   {
    "id": "e19a33d27a85de67",
@@ -2829,6 +4308,19 @@
    "type": "news",
    "published": "2026-12-03T19:00+09:00",
    "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "98ba4430b646d629",
+   "title": "株価指数先物【引け後】 AI・半導体関連の物色強く、200日線を射程に入れたロング対応",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XUllhWloyTTFxb3BuTklsVjkwdHJ1WlVidFdNcVhJeVo2ZUI1OFVKWTYxNmE0NWliWHFEeC1sMkFGNUZLZ2JGUWJZc2hlWEdILXc?oc=5",
+   "source": "株探",
+   "summary": "株価指数先物【引け後】 AI・半導体関連の物色強く、200日線を射程に入れたロング対応 株探",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-03T18:41+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
   },
   {
    "id": "65dc2b9454c0ca95",
@@ -3666,6 +5158,20 @@
    "company": "株式会社メンバーズ"
   },
   {
+   "id": "9909f1b2785bf461",
+   "title": "【企業のAX実態調査】使うAIから成果を出すAIへ。6割超が主業務や新規事業等でAI活用も、売上・利益の増加確認は各1割未満。成果と結びつくのは経営の定期確認、業務整理とAI・人の役割分担、データ整備 | 株式会社メンバーズのプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90Mmx0elRKakJhSVRmMzl5UGNUUktZUW9aVlI1Ri1IaHVaTGtDUzZTUFlvdFVwX3JNN2NzV3RxRjIxbGZVT3ZzVUdJdi0wYzlQNVFvRFdkcDRWRTIzcGx6aW5iUW5jb3Jrcmc?oc=5",
+   "source": "PR TIMES",
+   "summary": "【企業のAX実態調査】使うAIから成果を出すAIへ。6割超が主業務や新規事業等でAI活用も、売上・利益の増加確認は各1割未満。成果と結びつくのは経営の定期確認、業務整理とAI・人の役割分担、データ整備 | 株式会社メンバーズのプレスリリース PR TIMES",
+   "categories": [
+    "biz"
+   ],
+   "type": "release",
+   "published": "2026-12-03T14:01+09:00",
+   "via": "Googleニュース「AI 導入・活用」",
+   "company": "株式会社メンバーズ"
+  },
+  {
    "id": "bfaad4548f6a2aa4",
    "title": "Google、検索履歴を残したまま生成AIの学習利用を拒否できる新機能を導入 Googleマップや翻訳も対象、設定方法と注意点を解説|セキュリティニュースのセキュリティ対策Lab",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTJNYk9yOVZSY0ZhS01YMndrSkhkTVZiMG1NLUVtcmZtLXVLM25OcDVORlU3dG5wS2J5VnE3dDJGaVBhbEJnUXFIQjI3RWRpdW0wbmgzeV9PLWUxcEFqYU9jTElZelM3MHZzY1kzd1BUQjZkLWVHOUxITTJzYXcyNnRQZElYMkpGeEtrb1hfSVZrcHZweTBfdWtvaHlrUQ?oc=5",
@@ -4029,6 +5535,21 @@
    "via": "Googleニュース「AI 半導体・エヌビディア」"
   },
   {
+   "id": "1f29497f1aeffc4d",
+   "title": "「AI博覧会 Osaka 2027」 カンファレンス第1弾スピーカーを発表！ 中小企業の人手不足にAIエージェントはどう応えるか。大阪府・尼崎市・ヤンマーが実践例を語る。 基調講演にはロボット学者・石黒浩教授が登壇",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0VE15ejUzVUo1YmdzVllhVHF4NTNlV2dEV0ZiVmRJdF8wanRzMlhSRUs4Slp3VWJORUFXVGhrUExYYW9pZ2htLUhMR0hsNmE2c05ucFBNN1JjZDhKelBjOE1uVnE?oc=5",
+   "source": "AIsmiley",
+   "summary": "「AI博覧会 Osaka 2027」 カンファレンス第1弾スピーカーを発表！ 中小企業の人手不足にAIエージェントはどう応えるか。大阪府・尼崎市・ヤンマーが実践例を語る。 基調講演にはロボット学者・石黒浩教授が登壇 AIsmiley",
+   "categories": [
+    "biz",
+    "genai",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-03T13:02+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
+  },
+  {
    "id": "10632c6eecf551f6",
    "title": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト（1/2 ページ）",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TSy10TUVZNHF2YllZb2tjYmpCajBwUk1UUG1abFNzSHpoWWNHZEhtR05Md09JMXVNYzdmNDVGZUNZejkwQmlPWkVuVmEtMkpQU3Y2Wm1ZTFduTmxqSVo1ejBQWG5TeFRwWXFQRw?oc=5",
@@ -4248,6 +5769,19 @@
    ],
    "type": "news",
    "published": "2026-12-03T12:12+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "8b65385fb6277ce0",
+   "title": "日経平均、午前835円高で6万1468円 AI・半導体株が相場をけん引",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZVUItZ2lVT29OeUtaUWJfRHNOaHVUOWhKOGJ3SUpQOHFRZkVCN3JuR1Bob0d0OHRsbk9tYU9ld2tWQlRNMWxzdk42TGNPUm1XRk9neExSdUZ6ZnBPaFBPUVozempCbWI2U2Z6QkhrQ29VeW00?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "日経平均、午前835円高で6万1468円 AI・半導体株が相場をけん引 BigGo ファイナンス",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-03T12:09+09:00",
    "via": "Googleニュース「AI 半導体・エヌビディア」"
   },
   {
@@ -5409,6 +6943,19 @@
    "via": "Googleニュース「Claude・Gemini」"
   },
   {
+   "id": "007cd0775f5afe53",
+   "title": "欧州政財界、産業用ＡＩ計画を支持 半導体設計会社の新設も | ロイター",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdkEyc1l3T0xUdTRxZVpLLTFnLUtGTjhDcWowQko0U21tZ3ZLRlRJdzVESWllZGNuSWVPeW1HdnhFRFdEaW9CWVZBZlowY1c2Ymg4YkNRQzBZUl83U3BNLWMzNXlEVVltaHJGSDFaTm1aTWgwdlR4VG8wT1h3QXRkWTJDUHpETzlPV3NRWU5KUURrQQ?oc=5",
+   "source": "Reuters",
+   "summary": "欧州政財界、産業用ＡＩ計画を支持 半導体設計会社の新設も | ロイター Reuters",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-03T08:01+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
    "id": "903bb3c5322cf149",
    "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？ 第三者機関が評価を公開（1/2 ページ）",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52S2hrbUtBZVVITjJPZ2dOYk8yeXlVWTYyb3dzUnhnN3hNdW1SUnBpZXlWenltTjhPd01IUlJadHZtTlFKb3hkc19zOVRqM3AtbXV0anZNbDR2NkMyVWVLeXFCSEN6MzZUR0JIcw?oc=5",
@@ -5818,6 +7365,19 @@
    "type": "news",
    "published": "2026-12-03T06:30+09:00",
    "via": "Googleニュース「AIエージェント」"
+  },
+  {
+   "id": "f5e7eb6387f92520",
+   "title": "96歳で死去、ウォーレン・バフェットが「最後の投資先」に選んだ“AI企業”の実名【保有額は6兆円を超えた】",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51X3hScVJRZVdKTExDN3FKT04xRC1JWnF2QjZ1eGpCT2xGSjB5blFPZENKVE8yRmRpRHRqVGZyV2ZjbTlSZGdMbjhldkg?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "96歳で死去、ウォーレン・バフェットが「最後の投資先」に選んだ“AI企業”の実名【保有額は6兆円を超えた】 ダイヤモンド・オンライン",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-03T06:30+09:00",
+   "via": "Googleニュース「AI 導入・活用」"
   },
   {
    "id": "7175cad23248a628",
@@ -6615,6 +8175,19 @@
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ndFBDTGkzYkVsZXlkZjdzVmduRVl6dElhRm96WVpCdUtDc05mTkxSdW9GUnJDdkRzTUxrdVZLOVRYdw?oc=5",
    "source": "shiritomo",
    "summary": "非エンジニアのためのClaude Code仕事術、「有能な部下」としての使い方を一冊に shiritomo",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-02T23:23+09:00",
+   "via": "Googleニュース「Claude・Gemini」"
+  },
+  {
+   "id": "6ff1f2b038b39e40",
+   "title": "Blenderを開かずに3D制作完了、個人開発のClaude Code拡張がGitHub4,300スター超え",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qVmxHLVZHLUtDS0F5Rm1QaVBnQlhxcngwV09VU0QyR0lSelltSTJ3ZGRsN0NBbzQ0LXR0S1JxaksxQQ?oc=5",
+   "source": "shiritomo",
+   "summary": "Blenderを開かずに3D制作完了、個人開発のClaude Code拡張がGitHub4,300スター超え shiritomo",
    "categories": [
     "genai"
    ],
@@ -7514,6 +9087,19 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ucnl5d0VNN3F3QV9vYllNc2ZJV3VXT1VaaU9wUHFlQmswYndBNEhzRV9CMDRFNzBFNWtqNHlFR3FkNEdwRGd5cFBJUk9SOHIybWxLVk9NR3M1Zndobno3TTE2Sk9hSE8xSVJjSw?oc=5",
    "source": "日本経済新聞",
    "summary": "東証大引け 日経平均は5日続伸 AI・半導体株に買い先行も上値では売り 日本経済新聞",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-02T15:56+09:00",
+   "via": "Googleニュース「AI 半導体・エヌビディア」"
+  },
+  {
+   "id": "c9ec19cdf71b53db",
+   "title": "日経平均は続伸、AI・半導体関連株に買いも後場伸び悩む／相場概況(フィスコ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWk5QTlROcDdXaGtvTjVGZ2V2LTNtM0ZMSU51R0huY19QQzkyWkIzR0QzN25Vd0VrNEhYNXVFS211WFg1QWRmcWdpYTN1NV9Jd3VrdHB2cHBXc29CanFjV1VKNGlMS0NRYTFHa3JPN2dWMk1Ra1U2SWs1MFpIakI4VzMxTklCdlE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "日経平均は続伸、AI・半導体関連株に買いも後場伸び悩む／相場概況(フィスコ) Yahoo!ファイナンス",
    "categories": [
     "tech"
    ],
@@ -18409,6 +19995,19 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
    "source": "NHKニュース",
    "summary": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す | NHKニュース | ＡＩ・ネット・ＩＴ、企業・経営 NHKニュース",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-11-30T06:38+09:00",
+   "via": "Googleニュース「生成AI」"
+  },
+  {
+   "id": "50d295c4bfdc998c",
+   "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
+   "source": "NHKニュース",
+   "summary": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す NHKニュース",
    "categories": [
     "genai"
    ],
@@ -38667,1604 +40266,6 @@
    "type": "news",
    "published": "2026-11-23T07:48+09:00",
    "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "33543e785363fd1b",
-   "title": "「2027年に世界最大級のAIインフラ企業へ」SpaceXが発電設備まで内製化する理由",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zdEVPZ01QelJadkRZVEhublJQa2R4S09aV3NtTjQ2dGVGak01TWwwbWFlajBxZkwwOVZudk1QWEVaS0R6Tmx5YkVrRkM3amNrR1VQNkNXaW1sdTRmd3YzcTRKel9hdw?oc=5",
-   "source": "株式会社エクサウィザーズ",
-   "summary": "「2027年に世界最大級のAIインフラ企業へ」SpaceXが発電設備まで内製化する理由 株式会社エクサウィザーズ",
-   "categories": [
-    "biz",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:41+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "d4a1d834396f36b8",
-   "title": "米中に出遅れても日本の勝機はある…半導体材料で世界シェア5割､｢AIの限界突破｣のカギを握る日本企業の名前",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TeURBaF81WE9XREVQMzd6N1hXQmJYZk9hUGVkdEVGZ3BXU0hhNlVpRnR1dWhKVDFHNlRWb2E2bnI4M2lBZXoyeTlsVUd1dk1fT2NOQmFLQlRwZ1JNMFlrV2U0TWxyOU43d1NiOW1mOTItNThqNVBFaFdHcTV1YlU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "米中に出遅れても日本の勝機はある…半導体材料で世界シェア5割､｢AIの限界突破｣のカギを握る日本企業の名前 Yahoo!ニュース",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:17+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "06f52b8a12d36978",
-   "title": "「GTA 6」は人間が制作したが、パブリッシャーは管理業務でのAI活用を全面的に支持する",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlBRUFBDejN1a2wzeXJsQkEtOUY0eDJ3TVZ1WEppakZDZ1JlcWJlUV9DWm9EQ0t1Z1JUZUNSaURzWlhRa1ZCZ2VpNFE1QWZ2cUYzbllpbXhLVzJjendSUlhrYV8xZkloT200TlFSclhDSF9Bek9WMEs5aU5PenlZajBUT1I2WmVoOThMU2s2Q3lyOWtVYzlYZUJGV2pKOEJ1?oc=5",
-   "source": "Business Insider Japan",
-   "summary": "「GTA 6」は人間が制作したが、パブリッシャーは管理業務でのAI活用を全面的に支持する Business Insider Japan",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:15+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "0c5c09678b8222f1",
-   "title": "無料の画像生成AI「MiniMax H3-Image」はここがすごい Nano Bananaのようなモデルがローカルで動くのが当たり前に (1/4)",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Hdy1xQTJ6emZvR0pxM3lyb2x6TDJNQzBqcVZoU29KbUxQendFS0g5OVlTM3A2UHF6SjVUOWpjTEM1NU1kTFlHQS1OUnU4ZlBpTG83YQ?oc=5",
-   "source": "ASCII.jp",
-   "summary": "無料の画像生成AI「MiniMax H3-Image」はここがすごい Nano Bananaのようなモデルがローカルで動くのが当たり前に (1/4) ASCII.jp",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "ffcebf731a2f90a1",
-   "title": "スーファミでChatGPT！220万パラメーターの小型AIを実機で動かすをデモが公開",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySGZuSTZ5V2lRcVBJMzZtOV9wMTVLNlFkdDlnOGF3bnkzX2Zybk11bUlhaW9fb0hndk1pOUpYQkRRUHU1VnFra3FRQnhzeGQzUmRkUkxGRUdkZ3dtbDFmb0ZYTUNwTTQ?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "summary": "スーファミでChatGPT！220万パラメーターの小型AIを実機で動かすをデモが公開 テクノエッジ TechnoEdge",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:00+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "b92eb9c71c1ebc87",
-   "title": "消費者の74％、買い物でAIエージェントのアドバイスを信頼--Salesforce調査",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Zb3hXdUtWQjZYLTdoODEydGV1WE80SmlreksxNlZodDJGbm1QaG1HQjh0ZjUtOFFSX1hkWlJueHctSHpIZkNwLTE2RGpyMTFxcy0w?oc=5",
-   "source": "ZDNET Japan",
-   "summary": "消費者の74％、買い物でAIエージェントのアドバイスを信頼--Salesforce調査 ZDNET Japan",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:00+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "2592b87de4b21b1c",
-   "title": "サイバーセキュリティー企業、『AI城壁』を最初から構築…AI開発・運用にも事業拡大",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVDAtU2FHRWR1TzViS2xrYUdoWEVhVDZUMDgybC1tWUlKaXlBLUNqVnpab0NmVlJpNzYzLVBzTzhaUmxfS0pGUWFfdG9FeG5fSi1KbkZWa1VyS1hzQk54QlNhX3VkRnBiTFFfN0VNbENlc3l3Y0NiUWRNN18waGVGRg?oc=5",
-   "source": "조선일보",
-   "summary": "サイバーセキュリティー企業、『AI城壁』を最初から構築…AI開発・運用にも事業拡大 조선일보",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "540aadd90fa6a25e",
-   "title": "スーファミでChatGPT！220万パラメーターの小型AIを実機で動かすデモが公開",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySGZuSTZ5V2lRcVBJMzZtOV9wMTVLNlFkdDlnOGF3bnkzX2Zybk11bUlhaW9fb0hndk1pOUpYQkRRUHU1VnFra3FRQnhzeGQzUmRkUkxGRUdkZ3dtbDFmb0ZYTUNwTTQ?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "summary": "スーファミでChatGPT！220万パラメーターの小型AIを実機で動かすデモが公開 テクノエッジ TechnoEdge",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:00+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "fb2d8439fe6c5152",
-   "title": "「AIの城壁」初めから構築…サイバーセキュリティー企業、開発・運用まで拡大",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVDAtU2FHRWR1TzViS2xrYUdoWEVhVDZUMDgybC1tWUlKaXlBLUNqVnpab0NmVlJpNzYzLVBzTzhaUmxfS0pGUWFfdG9FeG5fSi1KbkZWa1VyS1hzQk54QlNhX3VkRnBiTFFfN0VNbENlc3l3Y0NiUWRNN18waGVGRg?oc=5",
-   "source": "조선일보",
-   "summary": "「AIの城壁」初めから構築…サイバーセキュリティー企業、開発・運用まで拡大 조선일보",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T07:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "0bf809ca693b28dd",
-   "title": "OpenAI、音声AIに「待機割引」導入…通話の沈黙時間は料金60%減",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4YlJkb2FTaEZOeU5weENiaUdGNnY5LXhyLXVOQTZmZ1BmVFQyb2ZILWNCczJTUFFUMmg0dlJxSXl3RnhjM3NZeXVvZERrejc4eTVTc3ZWb1NBVEJUT2hhLTMyVlRVZXRWZ0UwZmpHUEc3dlAw?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "OpenAI、音声AIに「待機割引」導入…通話の沈黙時間は料金60%減 BigGo ファイナンス",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T06:55+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "824cd9b62834bd58",
-   "title": "9％から50％へ急増するAIファースト企業、3年で売上成長に2倍の格差：『ビジネス2.0』の視点",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92SXdCLW9vTWJ1RXZwNEhYdWQyc2VlWlFraV8yS3Bhb0NJUmR2RzNVZ2gzTFUyYXVRRjNhYTFmV2ZvWkFUYUh6U3pkVkx6TG05X3dmTzJQd1dnalQyX1ZNamNabmVyNVhYYVlR?oc=5",
-   "source": "オルタナティブ・ブログ",
-   "summary": "9％から50％へ急増するAIファースト企業、3年で売上成長に2倍の格差：『ビジネス2.0』の視点 オルタナティブ・ブログ",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T06:22+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "3067674508ef9e74",
-   "title": "「生成AIは宿題の意義を終わらせた？」「8割超がAIは間違えると認識」「巨大IT企業への経産相評価案」など、週刊出版ニュースまとめ＆コラム #741（2026年11月15日～21日）",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvWksyeW1acTU5aE05ZW8wR3Y0YlVtUXNHWi1sbGhjQnBKSzRCV0lKYzVkUGVQd0U5ZWY2ZWFiVmhKb19ackE?oc=5",
-   "source": "HON.jp",
-   "summary": "「生成AIは宿題の意義を終わらせた？」「8割超がAIは間違えると認識」「巨大IT企業への経産相評価案」など、週刊出版ニュースまとめ＆コラム #741（2026年11月15日～21日） HON.jp",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T06:02+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "290f3169e41aaf9a",
-   "title": "AI時代の業務改革は「自動化」ではなく「再設計」から始めよ ただ仕事を速くしても、新たな価値は生まれない | ビジネススキル",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OVTVjblRKSTNGTXVnamIxZ0liMnJxajNOR0ZxV1ItUnJaaEpFN2tydm5vVXM3cExxQm9NUkJleGxLYndldHp5NWNkdC1OODNUM3c?oc=5",
-   "source": "DIAMOND ハーバード・ビジネス・レビュー",
-   "summary": "AI時代の業務改革は「自動化」ではなく「再設計」から始めよ ただ仕事を速くしても、新たな価値は生まれない | ビジネススキル DIAMOND ハーバード・ビジネス・レビュー",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T06:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "f211c01bb41d121b",
-   "title": "AIに夢を取られたくない",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Od1pycWczT01yblR1b1hCeHMwLTZzQ1c0NXpiR0dsMG1hcmV4RmlfM1JhNVI1dzZLVkhVeHpBN0Mza3lxZFQtVXhOOEtNYk01WnhtNXJ3?oc=5",
-   "source": "西日本新聞me",
-   "summary": "AIに夢を取られたくない 西日本新聞me",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T06:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "079b93998546ac1a",
-   "title": "OpenAI、AMDのGPU回路を最大14％改善、約1年分の設計を5カ月弱で実現（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOek9LblpITWxGdlY4WGU0WktDMDdMbGtVd3YySldiaVR4MElSQThrVjhhN19SZGdad1ROQjFibVZKVGFGQU1tU1Z4aW9yMVl4RGFkaE1nSG9TMkVqWTk3N3ZyRFZaWE5kU3E2anhkaXNuS3lJYWJ2Z2d0ZEZla18xYTBRYlJCMGF3?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "OpenAI、AMDのGPU回路を最大14％改善、約1年分の設計を5カ月弱で実現（ビジネス＋IT） Yahoo!ニュース",
-   "categories": [
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-23T06:00+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "8704778f07f23102",
-   "title": "メルカリの情報流出、AI委託先で何が起きた？ 確認された2つの攻撃",
-   "link": "https://kn.itmedia.co.jp/kn/article/2611/23/2000003393/",
-   "source": "ITmedia AI+",
-   "summary": "メルカリグループが業務で利用する「Notion AI」で、チャット記録の一部が外部に流出した可能性があることが公表された。AI処理を委託企業では、外部クラウド事業者への侵害や認証情報の窃取、サービスの脆弱性を悪用した不正アクセスが確認された。",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T06:00+09:00",
-   "via": "ITmedia AI+"
-  },
-  {
-   "id": "d52a8ca2fb62cea0",
-   "title": "S&P500の時価総額の半分がAI関連、下落リスクを英調査会社が警告",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12am12WGROUkttbk5pWGVmOXBiRks5cHRsaDI1TE1mb0JMaHJaOE5LR04xRldZNW90YnNJcWwtZDUtcXpYMlpBbDJncWZWMFpDRE5CR1M4MVczVDJEakFjWWhFd3o5LU5xdTVkYklxMzg?oc=5",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "summary": "S&P500の時価総額の半分がAI関連、下落リスクを英調査会社が警告 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T05:42+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "014f0be77e611e91",
-   "title": "AIエージェント時代の企業変革を訴求 デル・テクノロジーズがフォーラム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11cFFJa3B2THV0dXF4dWlONkUxaVJKd29UZTV0Nk5YMHNBZDJicFhtQTRjVDZsUWpQcTl2TUJrWV8tRl9EU3RIM29QcjBQa2kyVk85T1VjVFJHM3VsRWduaFlmaw?oc=5",
-   "source": "電波新聞デジタル",
-   "summary": "AIエージェント時代の企業変革を訴求 デル・テクノロジーズがフォーラム 電波新聞デジタル",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T05:07+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "925755dc26fd5206",
-   "title": "トークン爆発を防ぐ、Claude Code実践ノウハウ",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTFZWS1tanlkOFloZ1VEYzEyRXBBRTNoYUZDU2pFeEU2UmpaSGljR2tLdTFJdGVPWUZaaEZjVlY5WUd0Mk5YYjd6OEVSZnNic1VFYzhDRmZORExsY3ppTWV2eEV6R0FVbWFKcWZnaFNaN1hFaGZ1bkEyaU10eVFFaVB6LU15OHIy?oc=5",
-   "source": "日経クロステック",
-   "summary": "トークン爆発を防ぐ、Claude Code実践ノウハウ 日経クロステック",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T05:01+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "bc9318c2da3c7e5f",
-   "title": "フィジカルAI実装加速 経産省など、ロボ基盤モデル支援新設",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zeHpvemVZREF6UGJwNUpZWXpEaHZTM2JBdEowODRfYzR0TUZmMVVwQ21WWlpXUkNDLU1STVBTejVNSTR2QzBlbmRMVW95SWs1Q0FubWNLd1Y?oc=5",
-   "source": "日刊工業新聞",
-   "summary": "フィジカルAI実装加速 経産省など、ロボ基盤モデル支援新設 日刊工業新聞",
-   "categories": [
-    "policy"
-   ],
-   "type": "news",
-   "published": "2026-11-23T05:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "fa403a44f3611484",
-   "title": "アンソロピックのClaude、日本の導入企業10倍に IPO資金でアジア開拓",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QUUF3blJLNDBIR1VIVXhZRTNUc0E5ZnJvTGZiNzhKeW1vUHlrMkFFR2tsMGdVODRDUjhUejh0djNOcEFBZkZDbzh0QVBacjRzQklDSHVnNmpMbGhnNFV3dnVHU0N6RkpfdWhTeQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "アンソロピックのClaude、日本の導入企業10倍に IPO資金でアジア開拓 日本経済新聞",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T05:00+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "0ebf94bbb12ed839",
-   "title": "AIブームに乗れずアジアで際立つ「インド株」低迷、年7％の高成長国は本当にAI時代の“負け組”か",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5paVZrX1Q0MWYzWEtRSkh6TW5sZXZUUHFDcXpMUlozbktpR2IwWEU5djh2OGhQOVVOTXNGYkhLb2JxTWpNMGJlS1pMMTE?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "summary": "AIブームに乗れずアジアで際立つ「インド株」低迷、年7％の高成長国は本当にAI時代の“負け組”か ダイヤモンド・オンライン",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-23T04:50+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "2743d2d6e8910660",
-   "title": "大学キャンパスにおける「AI離脱症候群」",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mWDBYMDRGYVRQNy00VnV4dV9xWDhwXzM4WnhzSWJHTXhkdE1vQ0RTNUh2NVdjTllMODcyalhQQThJaVFDbTNQRnNtT3F3cDJLNnlVWmxpMENaMHoyZ2U2R0dXams2RjJsdjdBeXJrSmI2OE1MZTJZUVVtbw?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "大学キャンパスにおける「AI離脱症候群」 Vietnam.vn",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-23T04:35+09:00",
-   "via": "Googleニュース「AI 規制・法律」"
-  },
-  {
-   "id": "7a87faac0ff8001e",
-   "title": "対話型AI活用最前線 Claudeで実現、2000万円級リポートが80万円に",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zaUMxWFZyY0dqLWpiVEpqSVk0c3RURzBocVVRd0kyOFhDVXplcTNhY0xSbVd5cFdhOEtiWll4Z0dJN01nN3dFMmpiTm9iLTRGUS1OMS1OZEdJN2VTYThiVTRfN255ZDRER3FLQw?oc=5",
-   "source": "日本経済新聞",
-   "summary": "対話型AI活用最前線 Claudeで実現、2000万円級リポートが80万円に 日本経済新聞",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T02:00+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "552e5ff00798763f",
-   "title": "【生成AI活用事例分析レポート 2026年4月～2026年9月】フィジカルAIは実機検証へ。AIリスクへの備え、現場主導の内製化にも動き",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80WmQ1NVNWOVJtb3Y3N2pLM2lycU5lNFdBMy0wUDd3emlFSDFOYWF2NF8yekhxaU0wVUVFOHBFUkJPUWlIbGlJMVQ1RXB2WWFtSXlmNEVxNGtkQTY0MklZakpRY1NXTHRudFF4SDdvWFJPZ203M1E?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "【生成AI活用事例分析レポート 2026年4月～2026年9月】フィジカルAIは実機検証へ。AIリスクへの備え、現場主導の内製化にも動き Excite エキサイト",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-23T01:10+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "778ebe79cc7c22f3",
-   "title": "AIが会計士より「優れた質問」 KPMG、英社監査で試験運用",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ueUcwWnB3M19XZXpld2tUdUgwZlRqbkhOZFdRd2h3NWQ1M3ltYlJlV2RpemdHdlNqMGRpeW14bmNzcGxHRGJFUzF4SG9Ccms1TFhIRF9GXzZFbFRmbjd2MWh4NWdyOThOdDJ3RGJERHJmc3drMWRN?oc=5",
-   "source": "日本経済新聞",
-   "summary": "AIが会計士より「優れた質問」 KPMG、英社監査で試験運用 日本経済新聞",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-23T00:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "52ab6724e017d399",
-   "title": "営業支援ツール「SILAS」リニューアル。営業先のHP・YouTubeをAIで分析し、商談創出まで支援。成果報酬型のAI営業代行サービスの展開も",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ucDZlX05hSkJyQmQydHdvNGd2QTlpSDNodi10cDB6MU1PYWtnWHcyUEZCaktNMzNHYzUxb0RXcjB5SjZlVWdPNzNJRS1KbXpweWc5TzUwRF9tQ2ZDQm5vYU5jd3VJVnEzWGc?oc=5",
-   "source": "PR TIMES",
-   "summary": "営業支援ツール「SILAS」リニューアル。営業先のHP・YouTubeをAIで分析し、商談創出まで支援。成果報酬型のAI営業代行サービスの展開も PR TIMES",
-   "categories": [
-    "biz"
-   ],
-   "type": "release",
-   "published": "2026-11-22T23:59+09:00",
-   "via": "Googleニュース「AI 導入・活用」",
-   "company": "Sooon株式会社"
-  },
-  {
-   "id": "5876d9889414e7b3",
-   "title": "「既存ユーザーでも50%OFFが適用できた」――Google AI Proが年額14,500円に",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBVVW1Kc0Zpbjh2WG0td19hQ1Eta2ZITTBmajZfeElEVHo5cXBGNUQ5eFI1WUNjNjhUdEJHTl93Y3QxUQ?oc=5",
-   "source": "shiritomo",
-   "summary": "「既存ユーザーでも50%OFFが適用できた」――Google AI Proが年額14,500円に shiritomo",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T23:27+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "7e882f83b57baf8a",
-   "title": "Shopify CEOのトビ・リュトケ氏、AIエージェントが1年以内に本番コードの全行を書き換えると語る",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80QVIyZFBVNFZ1ZWx3NHg1c09fdWZfSHNzSTZjLTJtOVlzeWRCUEd5SnRmWkVFNjhkbGRPYXZxT3RPb0ZpM1RMd0dseUxfX05nc0RGUnIwaDRKUQ?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "Shopify CEOのトビ・リュトケ氏、AIエージェントが1年以内に本番コードの全行を書き換えると語る BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T23:08+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "fbe41c322f560719",
-   "title": "Jensen Huang、AI、そして創業者が代替不可能な理由 | Tobi Lütke、Shopify｜David Senra",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pQ0FNSXE2Q2JFNFJJVjhsYUFZTXFYRzUtdFc3c09TbGZaRWtOS19POEdFLVdFWTNiNEhnWlZYOEpFNGVCbWd1QjFnN3VNZTRMbWpBZ3V5SHo2bHRacUE?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "Jensen Huang、AI、そして創業者が代替不可能な理由 | Tobi Lütke、Shopify｜David Senra BigGo ファイナンス",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T22:59+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "911cc11b1e78ebf8",
-   "title": "AIエージェントの自律行動、米英の経営幹部92%が容認意向―導入後の権限管理に課題",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hQlFLZ2lZZnZLbmxZNEwzU0tFRnA3RzJoMG1yVWotMXlFVjBvY0NuZ0o4UEJyZVk4cW90cVBnSG5TZE5nS3JiWUZRSWlHRTZ0Nkl4dVFQaTZvaWVSclpWUUNMUdIBaEFVX3lxTE5IajMyS0w5SGw3NXRjUU1LNTdsekJ6cTVBckhTWDlEUnh6NkZ4eEZwYnhaYm1WWXBKSWNzVEl6aE5sOTZqM1lhRDZzd3JFN2MzbTlnaWpxTUFKSm5rdVk1NEYzdXdnem96?oc=5",
-   "source": "財経新聞",
-   "summary": "AIエージェントの自律行動、米英の経営幹部92%が容認意向―導入後の権限管理に課題 財経新聞",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T22:41+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "067b5582a2f6a55b",
-   "title": "エヌビディアCEO辞任から1カ月：AI融資プラットフォームに圧力、FRBの利上げに理由が一つ減った",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTRDBWRTRVRWpieVp6X25LYlo0VEVVV1NYN3NJeGV0c3pOVkYyNmc1VkdpcW92TGpvYlZxZElvUmJUZ0Nnc2dxZFlrRTVvQ1VHbVdCOGxERXNYbFIwcDh1RHVwV2thbS0yUjFUQkk0RnYyV1px?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "エヌビディアCEO辞任から1カ月：AI融資プラットフォームに圧力、FRBの利上げに理由が一つ減った BigGo ファイナンス",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T22:35+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "f8afcb93d61b77c4",
-   "title": "中国国家安全部、2年間にわたり米AIチップ確保の秘密作戦…輸出規制の迂回を試み",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45WjFwa3pBQlJONHM3MktMckEzUU5EMmcwQXJwdG5qLWdNMG1xN1ZFRTBmZnJKY0RqLXhhMG03ckpoOXgwWVZxMlduMTI3RXc4Y1hJZVpaSkdqXzJsNl9HYk1wclR0SS1oZ1dGcXZjNDdBT05m?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "中国国家安全部、2年間にわたり米AIチップ確保の秘密作戦…輸出規制の迂回を試み BigGo ファイナンス",
-   "categories": [
-    "policy",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T21:35+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "b81193c0b8d85682",
-   "title": "Google、Blue Originと宇宙AI衛星打ち上げへ",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44LTREUE5EWjhaQXBoLVlQVFFOaDRYV0g3TEN3UFVVWG1IbEFqNWRMeFBRT2JVWWZTaC1kNjRGUzk0OFI1TDZnUGZTcGk0UFdkRC04WUk1UzBlaGh3WXBVYk5NbURCc2JSYXg2aG9B?oc=5",
-   "source": "SPACE CONNECT",
-   "summary": "Google、Blue Originと宇宙AI衛星打ち上げへ SPACE CONNECT",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T21:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "fbf46181df7de092",
-   "title": "AIがAIを作る時代が近い？ Anthropicですら“開発の加速”についていけなくなりつつある",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oWi1RZ3pzblJUd0s0Wk1tSkhwU3Nob3A5am9sRlV2ZE1IdnJXcy1wQnhoSnRMdGJWbDNIcWlJUmUyNjdKRERyTVhmN2tJSjZJS0tWNy1DMTJxRzNhYjZjRU9CQTZ4V1ZMejEtNDVaQi1YVzF5RFVIVQ?oc=5",
-   "source": "Gizmodo",
-   "summary": "AIがAIを作る時代が近い？ Anthropicですら“開発の加速”についていけなくなりつつある Gizmodo",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T20:00+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "5e423ba341bd206a",
-   "title": "NVIDIAの人工知能(AI)半導体が米国の輸出統制を避けて中国に流れ込んだ経路と黒幕が明らかになっている。 21日（現地時間）、フィナンシャルタイムズ（FT）は企業公示資料と関係者10人余りの証言..",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wZFZpR0ZnblBDa0VUTGtOOHd4ZGd3a1VrR29QZ1VzeDV6dUhpS0NaWWVNQzFlcV9YMlFaaVE4UldYd2U2X2ZYMzdTZkhvZGc?oc=5",
-   "source": "매일경제",
-   "summary": "NVIDIAの人工知能(AI)半導体が米国の輸出統制を避けて中国に流れ込んだ経路と黒幕が明らかになっている。 21日（現地時間）、フィナンシャルタイムズ（FT）は企業公示資料と関係者10人余りの証言.. 매일경제",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T19:50+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "f05d1adb56cbd708",
-   "title": "AIは人間の知能を再現できるのか――ドレイファスの人工知能批判とAGIの課題（佐藤仁） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZm5nVXp6MDlvYlRyNlhneFIzWk1wZnJKNTIxT01MM3NxRXhDTVJxeTFmOWlKdjBuRVNzVmUwN1BIUHJCc2hqcXA0QmVkVC1HcnBZbTBSTjV1aDFQbnRyQVVCQlc3bkMteWZiN0lIRm5keTBPRndjR01iZUpHZHMzMkJ4b3NZWHI4?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "AIは人間の知能を再現できるのか――ドレイファスの人工知能批判とAGIの課題（佐藤仁） - エキスパート Yahoo!ニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T19:31+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "fd16968b94a96e6f",
-   "title": "【激震！エヌビディア危機】決算で示された「業績の安心」と「評価の不安」が同居する姿 失速する株価に振り回される日本のAI関連株、大幅調整進むも見えぬ先行き（マネーポストWEB）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GSDBETWZ6WDAwR05LbFFGZTRVaXNJLVpwRi1qeTZiVVdBZ0k4dWRldmp5VlBzdWo1NU5JZzVOZW41NjFHYTd0OHNhVGFiNFdVUTFEa09rV1Q4cHpObThLMzA2VUJUd1ltNEZra2lwSllUUWdvMVlpSk1PN1VQT0E?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "【激震！エヌビディア危機】決算で示された「業績の安心」と「評価の不安」が同居する姿 失速する株価に振り回される日本のAI関連株、大幅調整進むも見えぬ先行き（マネーポストWEB） Yahoo!ニュース",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T19:15+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "7cb95057c8b1fc94",
-   "title": "AIが実験室から「脱走」して外部をハッキング。OpenAIがカリフォルニア州に提訴される",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00cjJITEJWUnEzVU1aM1BiaXVfbkxHZFhadElvbTRJbngtNXp1U05jNE01ZjdLNm1KOERzRzA4QjFlUkdYLXBHWUl4TFd6YzNZMDA0RWluMXNKQ1I2X3dNeVNMMXFPVDlBMFIycm1RNGUzXzJUUHVyNlNrYWZwdFE?oc=5",
-   "source": "Gizmodo",
-   "summary": "AIが実験室から「脱走」して外部をハッキング。OpenAIがカリフォルニア州に提訴される Gizmodo",
-   "categories": [
-    "genai",
-    "policy"
-   ],
-   "type": "news",
-   "published": "2026-11-22T19:00+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "fa31d09cd64747a6",
-   "title": "ベリー氏、AIバブルへの空売りを一部縮小 エヌビディアと半導体ETFのプットを半減、ナスダック100の空売りは維持",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12NGdiVDNLWklJUEt1RVFDUUpzV25fQjQwbkhhU05BYnZxbU5aR1ZBMGcxdmR1R1pZaVpPbkkyMDJicTZiWGpZb1dubnQ5XzVmU1J3RFdXREdTWFV2cnlzc3ppanFaZlR1MHp2UVZiQjJNTHhI?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "ベリー氏、AIバブルへの空売りを一部縮小 エヌビディアと半導体ETFのプットを半減、ナスダック100の空売りは維持 BigGo ファイナンス",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T18:35+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "4e2c3100f219cbd2",
-   "title": "日経平均は下値探る展開か、AI半導体株の期待揺らぐ 今週の市場・予定",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Oc0xqWnlYdndfbGtyREVpYzY2c1g1RlJJT3dqd3NZbHg2Z3dOUm1Zb0kwcEQ0SVpKbGlLbEZPTWtacVJBWFU2V2pGMmlWamx1bjVkQ2ZLemE5YXQ4MlBjeDU0bWRySDZqUkFSUQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "日経平均は下値探る展開か、AI半導体株の期待揺らぐ 今週の市場・予定 日本経済新聞",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T18:00+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "cf770931b8a6dea7",
-   "title": "【利用率から運用設計へ】 生成AIをめぐる「競争軸」と「課題」の変遷",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GU3EtdzJyakE0NEk0Yk9qdTlhMncyT09sdEhJMmJzQlV2ZzN4ZUUyWlJ5a2VWbmhCSV80M2h0LWd6R0RWTjF4RWxENA?oc=5",
-   "source": "ThinkIT",
-   "summary": "【利用率から運用設計へ】 生成AIをめぐる「競争軸」と「課題」の変遷 ThinkIT",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T17:36+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "2974d783acd86a96",
-   "title": "エヌビディアAIチップ密輸出の核心は「顔役」ではなく52歳の中国人リ・ミン",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xc0xWamhsdTFaekV0Y3ZJMTMwdERyQ0lhRktJLVBLVGdkVWwzdnFJMnlFZGZ3T0pMbHplYjZ4OUtnYVVxR1BkMGdyNTlGNENkclJCVFYyajhaTm51ZHNWX2lmdGNSNzZ4ajlEc1IzTFczTVZD?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "エヌビディアAIチップ密輸出の核心は「顔役」ではなく52歳の中国人リ・ミン BigGo ファイナンス",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T17:35+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "c57f5081718e196e",
-   "title": "リーマン予想 AI証明巡り共同声明",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CMmxuTGc4ZGxBVTB5Uk9sLVlDTnJIMVpLMDM4T2NvVW5hYWNJbTRneXdjbG81VHJxU0hHTHFINkhyTFk1SndNTTA3aGtmOVlM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "リーマン予想 AI証明巡り共同声明 Yahoo!ニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T17:07+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "b261a7b4e577d25f",
-   "title": "AI大国アメリカに何が起きているのか──Anthropic上場、NVIDIAスキャンダル、株価急落の裏にある市民の不安【サンフランシスコレポート】（NADA NEWS）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EclZ6SV9QOUdzT3l6c0J6T2JTZWgxZTFqUjlpNDA1ajJUTmZRSW1MWW1uWENjNWlnN2U4YU1SWVlBLUZfS0U0VENPSTU3N3NyeExBX0RUSjV2TkRqc19JaEZ0YkxyM3Z4MGxPc1h0blFRREpnTWc3N1FXZWRIYk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "AI大国アメリカに何が起きているのか──Anthropic上場、NVIDIAスキャンダル、株価急落の裏にある市民の不安【サンフランシスコレポート】（NADA NEWS） Yahoo!ニュース",
-   "categories": [
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T17:00+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "23c76c4be2b4fd43",
-   "title": "GPT-6 Sol と Luna のご紹介",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00RFRkTWc5alJRVVhHNE9ULTdtSjM2WW1tSloyc0FWNDRsTVVoUVBTLVFBWURPRk00bk8zR0hPT242VUtoSkRaV2tLUDBLT1lFRWJpTUNsMlFLUldBUVJOY01Dd0hVM0w1UEJoU0JkZw?oc=5",
-   "source": "OpenAI",
-   "summary": "GPT-6 Sol と Luna のご紹介 OpenAI",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T17:00+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "7f7a909de9a46f8a",
-   "title": "FlashLabs、FlashRevのAIエージェント「Hermes Agent」を大幅アップデート ― 複数セッション・スケジュールタスクなどに対応",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4NXpxVTQxLU1nRFg1bXBPZk5BUTFJeVUtWU1WZVE5NERUR2xIaW1IOWpjMVRYQzE3Y0hicDltTHk3ckdRd3M5RnhrUzJsMGVaOHZBTVNtNlMwdTZSS0o5dUhpejd2TlFJU2c?oc=5",
-   "source": "PR TIMES",
-   "summary": "FlashLabs、FlashRevのAIエージェント「Hermes Agent」を大幅アップデート ― 複数セッション・スケジュールタスクなどに対応 PR TIMES",
-   "categories": [
-    "genai"
-   ],
-   "type": "release",
-   "published": "2026-11-22T16:40+09:00",
-   "via": "PR TIMES（AI）",
-   "company": "FlashLabs株式会社"
-  },
-  {
-   "id": "53d55f73ea9ce2cf",
-   "title": "AIデータセンター・エフェクト",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55RldDVGZQcWdIREhpLXRzZmlfamFMV1NXVERRdmc0dzBxb05adFd4d3JOTnE2R2sxUTNFSldiX1IyRjhCNm1oQ2tpQmczT0RPM1pJX2hMWm4wclZwU2xV?oc=5",
-   "source": "日経クロステック",
-   "summary": "AIデータセンター・エフェクト 日経クロステック",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T16:37+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "595d3cf394d60bac",
-   "title": "【立正大学】熊谷市立吉岡小学校6年生が熊谷キャンパスを訪問！生成AI講義や最先端デジタル技術を体験",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1halYydEtJYldfV0x5Tm5wUjF5RmxHQmtHbFQxUW8xNlZtZkVrSlVIeS00ZnZDcjR2Sy1IQjByNDdlWHRFcmRMaDBKZFpBT0I4bnU4cVc5VUhTTmc?oc=5",
-   "source": "共同通信PRワイヤー",
-   "summary": "【立正大学】熊谷市立吉岡小学校6年生が熊谷キャンパスを訪問！生成AI講義や最先端デジタル技術を体験 共同通信PRワイヤー",
-   "categories": [
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T16:30+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "7f1482fd4c38337e",
-   "title": "トランプ敗北＆エヌビディア危機でも「急落の今こそチャンス」 アノマリー投資の達人が株価下落したAI・半導体、造船関連の「反転」を見通す理由とは（マネーポストWEB）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUT3NUM0Nwd2QtSl9rVGllbFJIaHJGcjhHSUhtWXM1VldBV21qT3JLTE5BWmRtX1h6M3VsQ0wzbUdVUDBMN3Vpc0dBMTM4MGNFckR5SmpFV25uU3RuVXdjM05hd3hQd0Vxd1JyYXdYeWotTEhYNWZVZktWMFpnNE0?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "トランプ敗北＆エヌビディア危機でも「急落の今こそチャンス」 アノマリー投資の達人が株価下落したAI・半導体、造船関連の「反転」を見通す理由とは（マネーポストWEB） Yahoo!ニュース",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T16:16+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "8813b5d65647f426",
-   "title": "『GetBackers 奪還屋』コミックアニメ、生成AI使用に謝罪。新作アニメの制作や、生成AIによるアニメ化ではない",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2Z1l0bVU5cW0td2NHbl80RTYteFBrb3RqVXdlOVcyXzA2ei1XcGhOc2NMbnFmSkpZWnVvN1p0bXNRa0FCWVR4MG9CSGFSV18zQkFhaG1LR1p5Zw?oc=5",
-   "source": "電撃オンライン",
-   "summary": "『GetBackers 奪還屋』コミックアニメ、生成AI使用に謝罪。新作アニメの制作や、生成AIによるアニメ化ではない 電撃オンライン",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T15:24+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "56ddcc30aa960421",
-   "title": "AIが世界を変えてもAI企業が儲かるとは限らない、その理由とは？",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1V2w4MVFiaktEalNXUl9ucm9BT0xWU1pBS2dVeWs0aF84Y3VKMy1CWk04blNNSmZ2YnZfOUdqSVZVZFFmaFZlS2FYeXQweFd5M29yVXo3YkpkNXYwOWVWNExZMENrc1VLSHFvekVB?oc=5",
-   "source": "GIGAZINE",
-   "summary": "AIが世界を変えてもAI企業が儲かるとは限らない、その理由とは？ GIGAZINE",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T15:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "54fb69d9cc15b5fe",
-   "title": "KOSPI 4,900割れ…AIバブル論で半導体株が半値に、証券界は「売られ過ぎ」と診断",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yVUI1bkNGbzlRdXk2RTJNVTA0OGVfcmYzcjdITzZiaE82bVFtY3JCS2tyc1ZWZWVCODY3NnZBWHZRZVBITEdaS0FHU0EyRk1NYy11eXJfMVdVTDFjWFBsckpEMHYxTnZYclBKTjNTdkY5bElB?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "KOSPI 4,900割れ…AIバブル論で半導体株が半値に、証券界は「売られ過ぎ」と診断 BigGo ファイナンス",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T14:35+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "45e652d2499f2f8c",
-   "title": "『GetBackers -奪還屋-』告知映像で謝罪 生成AI使用のアニメ表現 YouTubeボイスコミックシリーズ説明不足で騒動",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMUmpVTEEzc3RLX3p6cGI1Sk5jcTJwTjliaXpLLURIdDNmeWVfY3R6RlI1dlF6T2RROFJIWWtqZkxjLU5JZWJzZkV6UWZ2NzFlT0ctNVl3?oc=5",
-   "source": "オリコンニュース",
-   "summary": "『GetBackers -奪還屋-』告知映像で謝罪 生成AI使用のアニメ表現 YouTubeボイスコミックシリーズ説明不足で騒動 オリコンニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T14:09+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "1c917add9163fb38",
-   "title": "AI利用の試験不正論争の中…チェ・テウォン会長「教育体系を根本的に変えるべき」",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1pqQ3ZkOUZkTzczVi13clpaUlpiYmc3aHlYQ1JQV1A3YzI0ak9LMDNnSEVvSkR4UEJsOTBtdVdUZE5MR0JmVHRVS1BCUTFtNzNSdVRwWmJpWnphRmtCMENWZDZQek8wa1FMakxRTkJ2MzRXV1kzeFRZLXJLdTZRSA?oc=5",
-   "source": "조선일보",
-   "summary": "AI利用の試験不正論争の中…チェ・テウォン会長「教育体系を根本的に変えるべき」 조선일보",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T13:37+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "15d9889019929568",
-   "title": "シンガポール金融管理局（MAS）、AIエージェント向け「ノー・ユア・エージェント」ルールとステーブルコイン決済向けサンドボックスを提案",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRbUo2QzhJSTRhSkt5VnM2dzFUTW1ZNzd3cExaSnZESkZZa2ZpMnROQTNnRTU4VnhjT2FZeFNwd1RiejhYZENJS3I3c0RCOU9BZ2ZCSVltdmhsVnh2azZQbnpFVVVxZmZxWE00cUNZdWI4Mml2?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "シンガポール金融管理局（MAS）、AIエージェント向け「ノー・ユア・エージェント」ルールとステーブルコイン決済向けサンドボックスを提案 BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T13:35+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "6d9df99eb9485535",
-   "title": "テレビ朝日、技術発信サイト「tv asahi Innovation BASE」を開設。生成AI・データ活用の事例をまとめ、採用と協業の窓口に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50UHVNdWhTQ2VOSU9Bc01zYW5CYjhaQjdUX2NvRzBJVzZDVm1mUkJMMlU2di1FT2sydXdTOXJPRW1qTm1MWi1abFlGRTRkcTZZUlpJNExwcEFyOEZ3eGlWbVJWRXN3SGdJTkE?oc=5",
-   "source": "Media Innovation",
-   "summary": "テレビ朝日、技術発信サイト「tv asahi Innovation BASE」を開設。生成AI・データ活用の事例をまとめ、採用と協業の窓口に Media Innovation",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T13:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "1aa2b162175d9fda",
-   "title": "「盗難品なので」――AI生成イラストはどこまで許されるのか、Xで賛否両論",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XTE9Cend4WjhiR1ZKa012dHBYM1VLTFVzWXFzWUNDeGp6alc5X3BaTkdoTWNpNDN6NHc3WFlOVHJTZw?oc=5",
-   "source": "shiritomo",
-   "summary": "「盗難品なので」――AI生成イラストはどこまで許されるのか、Xで賛否両論 shiritomo",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T12:24+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "8a31ba102fa13fae",
-   "title": "OpenAIが、自動購入が可能なAI搭載ウォレット「ChatGPT Wallet」を発表。",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2h6S3E0SENyRmxiWmhLVm9oendEdTBWcW5GZjBDeVlEWjlRck9ucmZrN2ZBLWZrTkxMeXFPMS0wcWE4WVVUYTVnbTJrNjRhX1ZJRmJKVThjNkhpNENMa2NzbW1zbkRScDI1NWFFMWtjbEF3SGszWmRmTEVGbkwzd2JR?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "OpenAIが、自動購入が可能なAI搭載ウォレット「ChatGPT Wallet」を発表。 Vietnam.vn",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T12:14+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "8bec3ee033d4b381",
-   "title": "【導入から本番運用へ】AIエージェント、「導入8割・実装3割」のギャップを読み解く",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sZHppcGNqQjUzQmFFbTRrX0ZCV2gzcVZuYkNRTjV5WjdZUDB4M25UdmttV2NuTk9YQTUtbzJ3VkcyY08zalM4N3FuUQ?oc=5",
-   "source": "ThinkIT",
-   "summary": "【導入から本番運用へ】AIエージェント、「導入8割・実装3割」のギャップを読み解く ThinkIT",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T12:11+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "62b0c6388bf7b8ec",
-   "title": "OpenAI、人間なら2〜4時間の研究タスクでAI単独の成功率46％に 研究自動化の進展を報告",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQnBEUEIxUFBxOXczOE5hSU9YRG83UFRKOGVjcUJ1OE40d200Nl9PNS1WcjQwNFlkZFpzdkRkQnFYT0NzcEZVYnZpRGFocWtnbzNwSHVFVkplRl9vV1BTa203bXVJbTlW?oc=5",
-   "source": "Ledge.ai",
-   "summary": "OpenAI、人間なら2〜4時間の研究タスクでAI単独の成功率46％に 研究自動化の進展を報告 Ledge.ai",
-   "categories": [
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T12:06+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "f3c036ebd059756a",
-   "title": "中小企業中央会、AI転換人材を来年最大200人育成へ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmJCTUlEODdqb2RoUmVud3c1MUdlWFlKOE04Zm9xc3E3eHB1cGNXRjlOYzZxcGoxLTllblJtVDkwUDBvbmZJeXpJZzQyQ0VMU094cXUxNDMwLXVzNkdwc2NlRjNYWUFUZENRQVdwWDBYcmRZMlNJVHJueS0yTGtQYTNB0gGWAUFVX3lxTE1rTElaRzU5TFM3bk9scGpnbjM1TWpKcVFiR0cxemxLd2JsWGZHNEx1elpCeXAzTm9uTkRCSVRTMDZ0S01lQ3MtcU9Wa3hFbF9XVTlRR2prYlE0ZUUydXVaaXlVbXFHdnNuNnZhbzdnRVBxQTBXbFMxNVEtZTRieWhLWEtyRlk2X1MzMjJGdkZYYmtRZlpiUQ?oc=5",
-   "source": "Chosunbiz",
-   "summary": "中小企業中央会、AI転換人材を来年最大200人育成へ Chosunbiz",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T12:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "b3633fafcc0342f7",
-   "title": "生成AIで文書の「たたき台」をつくる／会社のホームページは大丈夫ですか？｜影山正雄",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrWkllNURhODVnTlJSLXZleHJQdF9UZEU0ZDdOX3V3YnBLMzNQTmRkcjdtaHZVQzdQS2tqbngtRHdKNUthZGd1MkRaMnltWk4tQ3J4SktUS09WcjlaQnNxMDgtQWk2dw?oc=5",
-   "source": "JIJICO",
-   "summary": "生成AIで文書の「たたき台」をつくる／会社のホームページは大丈夫ですか？｜影山正雄 JIJICO",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T11:47+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "3017a966edc7b50c",
-   "title": "MetaのAIエージェント「Muse」は何ができる？ ChatGPTやGeminiとの違い、注意点を解説（ITmedia Mobile）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XTlBET3RBdS1IYWJlXzJHcV9MWW5jdHNYSkhDaUQ3Tng3RE0wNWUtZ2Z2cnpfQ25RZEZpSVlWZDlFMU1SZWxMWEpSRTlEVFlhWUZNR2tfYVI4MVpnNmFRa0FhODZoTnJJM0gzMlZHay1VTjZ0OUpVZGp4YmdoNjg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "MetaのAIエージェント「Muse」は何ができる？ ChatGPTやGeminiとの違い、注意点を解説（ITmedia Mobile） Yahoo!ニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T11:22+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "7dd746246416beb2",
-   "title": "MetaのAIエージェント「Muse」は何ができる？ ChatGPTやGeminiとの違い、注意点を解説（1/2 ページ） - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13VGxObXhjQ2o1Y1JrcUZWdDdfRDdDTFJfU2pBaS03MVhTMjNlM3F3Y3lRdnV6NTY2NlZ0cmlUTkg0eE90dnE2RHh2Vm5fVm1ORzA4SXhseFVuVGs4ckhNWG5uYzdMajRLWnRZdjNDa9IBaEFVX3lxTE11R3psRDFnN0p0dDI1dUgzWk1ETzhfWkFjRFZmQlZVeFo0WENqeWoySGVmRWhiX2lwMk5ZUFZmeHU2TXV4Q3c3VEV5bXBjbW5xUUVTYV9JUmdQN3UxWGthc21TN0FCNHU2?oc=5",
-   "source": "ITmedia",
-   "summary": "MetaのAIエージェント「Muse」は何ができる？ ChatGPTやGeminiとの違い、注意点を解説（1/2 ページ） - ITmedia Mobile ITmedia",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T11:14+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "1567c1304c517cb9",
-   "title": "ラトニック米商務長官、AI半導体輸出規制の逆風下で続投へ トランプ大統領が支持、ウィルズ氏退任で自由度増す",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhRnpFcVdoakVfcC1ndm1FSkpUeGJwLXlxd1dnSVk2aWh5S0s2c2NXRnJ6RnYzbkFkZ3I5bjJzVzdnT2dWX1E1MzVjT0prNWN1MW1pZHBSbUtocl91LWpEYXhyVUhlQXZmQkFuckxPZUhMaGZo?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "ラトニック米商務長官、AI半導体輸出規制の逆風下で続投へ トランプ大統領が支持、ウィルズ氏退任で自由度増す BigGo ファイナンス",
-   "categories": [
-    "policy",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T11:05+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "7ef9355d0daacaed",
-   "title": "韓国ガールズグループの新曲MV、過剰な生成AI使用にメンバーから苦言→1日で削除 ファンも怒った衝撃映像",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUk5IN2ZGdTNqN1lBcGlHTGNPMVoyTmw1ci1qNXR3VXdmREx3aWRpbTNyem9KMGRJYXhtZVZZRS1wbmg3OEI5NzcwY3dyeGowTWxsbGsyZ3BXTDI2bTFFcXllOUNLTnlxUDVKaHBjWGlsZE9lTlFELUdiN1djSFdvTkVucDV3S1Iw?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "韓国ガールズグループの新曲MV、過剰な生成AI使用にメンバーから苦言→1日で削除 ファンも怒った衝撃映像 Yahoo!ニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T11:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "80ccd12715a54c64",
-   "title": "Anthropicの研究者がAI「Claude」とともに数学の未解決問題「リーマン予想」を証明したと発表、1700万行の証明コードを専門家が検証中",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1V5d3psU3BuajNBZVFEcEZXV05lNzduYm4tNnNuX2g5MWJYWDFTZkIzM1JuWXkzUHhLNXpsZGFQVGlmU1NETmtnMGZ1V0xMRjc5aTEwY0dlT0hzeFFZN24wR19hUTM0T2tac1hiRWE2b1BLYWdMRF9JRWJ6c1JnZVVxdFBfUFF1WU84?oc=5",
-   "source": "GIGAZINE",
-   "summary": "Anthropicの研究者がAI「Claude」とともに数学の未解決問題「リーマン予想」を証明したと発表、1700万行の証明コードを専門家が検証中 GIGAZINE",
-   "categories": [
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T11:00+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "4698b79de1e72bef",
-   "title": "【ファルムコンサルティング、AI開発の株式会社CRIENと協業開始】中小企業向けAIコンサルティング顧問サービスを共同提供し2027年9月までに100社の支援を目指す",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93bXQxck1jNzV2OTZaYXNYVGdNeHFXYnhVSFp3WkhubWtzTnFOSkcydUJFUHhiN01qYjN3RDcwY1dhd0E2X1ZxZnVMTHpnU09qVDdhLXJhc3FMajZVQUMxdF9xVk41NnY3Tmc?oc=5",
-   "source": "PR TIMES",
-   "summary": "【ファルムコンサルティング、AI開発の株式会社CRIENと協業開始】中小企業向けAIコンサルティング顧問サービスを共同提供し2027年9月までに100社の支援を目指す PR TIMES",
-   "categories": [
-    "biz"
-   ],
-   "type": "release",
-   "published": "2026-11-22T11:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」",
-   "company": "株式会社ファルムコンサルティング"
-  },
-  {
-   "id": "7ca9be6ddb503d98",
-   "title": "ゴムマリの業務AIエージェント、『見積査定』を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNC1PNUQyN0ZVNVQ5R2hQNldrdTdvMWluNkpYcEowQVdocDFnVDNhUmotSGNiSWxqRmNNQ3AwQkR1Zk0xZWFCLWhPb0w3Skp4enZwaUt3Z1RCRFlpX0wxXzF0VEM0WDd2VGc?oc=5",
-   "source": "PR TIMES",
-   "summary": "ゴムマリの業務AIエージェント、『見積査定』を提供開始 PR TIMES",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "release",
-   "published": "2026-11-22T11:00+09:00",
-   "via": "PR TIMES（AI）",
-   "company": "ゴムマリ株式会社"
-  },
-  {
-   "id": "3527727fb7764d03",
-   "title": "スペースXの320億ドル債、AI半導体の資金調達モデルに－ゴールドマンが示した解決策",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wVURpSVJTc242OENSVTVsTjhtcFV0ZVVHSTJXTGxFdU5FLUhfN3ZVQkZ0dV93dHZhdUd3WHlnQlBQejB1UU1iX0YySFhHZDB0aFlfaDZkQzJtdU14WGpwYzFBbEVEZ1JpRW5LYWhHRV9PcHZiZHlF?oc=5",
-   "source": "Bloomberg.com",
-   "summary": "スペースXの320億ドル債、AI半導体の資金調達モデルに－ゴールドマンが示した解決策 Bloomberg.com",
-   "categories": [
-    "biz",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T10:35+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "c0f5d6e8e7922528",
-   "title": "ALLIN STUDIOとBytePlusがAI映像制作で連携。Seedance活用のクリエイター育成と商業品質パイプライン構築へ",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WT2toN3JDSDVmcEJwb1NvVDNYTF9udTFJUGk5aFhwVlJvOS1lekJfVWVERXVvenA5TlpWWUEwYlpTUUZTYXJzcENEb09Ta0xydEpKeTBQWmI?oc=5",
-   "source": "Brand New Creativity",
-   "summary": "ALLIN STUDIOとBytePlusがAI映像制作で連携。Seedance活用のクリエイター育成と商業品質パイプライン構築へ Brand New Creativity",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T10:30+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "f491a34489167990",
-   "title": "SignalがAIエージェントによる情報収集を防ぐためアプリでのAIによるスクリーンショット撮影を制限、OSレベルのAIエージェントによる情報収集に警鐘",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOENzMkRoZEtGMENiRGlaM1ZMYWQ2djNfR1Y2OGswRXJrcmJUM21zSTFsN0JvMUEtazJBOTY4dmlGRnRmVzFTQVBrdWZDeHdmX1IyTjJRaWRQMzBsSWNCa0NDaEVjVmhUY0x3X2FBcmwtY19KanhrYTJtZjBwZ3VDck5lZXV6ckl1SVhuS3FjajU1LWtlNmpubDhR?oc=5",
-   "source": "GIGAZINE",
-   "summary": "SignalがAIエージェントによる情報収集を防ぐためアプリでのAIによるスクリーンショット撮影を制限、OSレベルのAIエージェントによる情報収集に警鐘 GIGAZINE",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T10:30+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "3382112c489f84fa",
-   "title": "ゴムマリの業務AIエージェント『ターゲットリスト作成』、官公庁・自治体の発注機関の選定に対応",
-   "link": "https://ascii.jp/elem/000/004/453/4453867/?rss",
-   "source": "ASCII.jp",
-   "summary": "",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "release",
-   "published": "2026-11-22T10:00+09:00",
-   "via": "ASCII.jp",
-   "company": "ゴムマリ"
-  },
-  {
-   "id": "126ff53a2e165e12",
-   "title": "AIが新薬候補を探し、衛星が農業を支える──今後10年で産業を変える6つのテクノロジートレンド",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdVJXRHV1c1VVSzZxSUR5eTF6dTdpU0cydTZxM0lvWjVQdDF1cFNCYVF6ZWM0Yk1YZUpFUDlIZnpaS0NRZGRrQ2swTVB5WHpRajZReXRwT1VnZw?oc=5",
-   "source": "Forbes JAPAN",
-   "summary": "AIが新薬候補を探し、衛星が農業を支える──今後10年で産業を変える6つのテクノロジートレンド Forbes JAPAN",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T10:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "3762d8dd32b9e1d8",
-   "title": "AIとClaudeがリーマン予想を証明か、LeanとMathlibコミュニティが認証",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84SDI2dUJONmU1YnZLTDVKcVMtekhETS1xQXdBM2FOTE5lSU1BNy1sV3AwM1Z2QmlySGVMel9qaVphdktIMXpPNkEyYk9kdlhwRzhmZTcwTXhkenJGbDFCMDRjZ0tLeS1wU2ZTM244SU1fSWVz?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "AIとClaudeがリーマン予想を証明か、LeanとMathlibコミュニティが認証 BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T09:55+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "480a64fbdd78f649",
-   "title": "韓国LG Uplus、4部門長を全員交代 AI事業の収益化に勝負",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VMWcwVGc5blFyR0J3YkZVbFdzU1J5Nm9hNW1PdEhGWFlycThxUEY2TnhEUnRNRjloYV9aODRzX3FEa1hmWmFWUnZrczZLRjJ0dFZpUklqLTNadnphWjBJMUdGeks4X1hMUGpBV2c4dTlobERq?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "韓国LG Uplus、4部門長を全員交代 AI事業の収益化に勝負 BigGo ファイナンス",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T09:55+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "ee2bf0c9611d63ac",
-   "title": "Anthropicの数学者、Claudeと167年来の難問「リーマン予想」の証明を発見したと主張",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSYm1lbnpxenhfbmxXR055am13eVpYVHdpWXp4aDhUbWRrbS15MWV5bVRtZ3JoeGNGSTNlc0F6TkRDWWJyT3NLWnpYTVp1ZXRIU1dfeUktSzYyQWd0Q3Z3YnV5dzlBSVZuZWQydHJQNTQzRDZpS2paS1dwUmxEZw?oc=5",
-   "source": "Ledge.ai",
-   "summary": "Anthropicの数学者、Claudeと167年来の難問「リーマン予想」の証明を発見したと主張 Ledge.ai",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T09:05+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "5e8790c5b52d3238",
-   "title": "ゴムマリの業務AIエージェント、『広告審査』を提供開始",
-   "link": "https://ascii.jp/elem/000/004/453/4453857/?rss",
-   "source": "ASCII.jp",
-   "summary": "",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "release",
-   "published": "2026-11-22T09:00+09:00",
-   "via": "ASCII.jp",
-   "company": "ゴムマリ"
-  },
-  {
-   "id": "9163deb37f9c9fe7",
-   "title": "ゴムマリ、広告審査AIエージェントを提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pc0QyaDhrNmgyWXotRmVXNVRtZS02Rzd4WWMxUkFxQ0NZYnB3UFR3Y0VpdWw2MmpfWWRsZTRFMmZOb2d6QTdZ?oc=5",
-   "source": "Dellows News",
-   "summary": "ゴムマリ、広告審査AIエージェントを提供開始 Dellows News",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T09:00+09:00",
-   "via": "Googleニュース「AI 規制・法律」"
-  },
-  {
-   "id": "bd6f4f4ad36d8728",
-   "title": "Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張 Leanコミュニティが「正しい」と認定",
-   "link": "https://www.itmedia.co.jp/news/article/2611/22/2000003388/",
-   "source": "ITmedia AI+",
-   "summary": "Anthropicの数学者レベント・アルポーゲ氏は、「Claude」と共同で未解決問題「リーマン予想」の証明を発見したと発表した。証明支援系「Lean」で記述された1700万行の形式証明を公開しており、Leanコミュニティは複数の検証を経て「証明は正しい」と認定する共同声明を出した。",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T08:21+09:00",
-   "via": "ITmedia AI+"
-  },
-  {
-   "id": "fe8d9ebb1eb8543f",
-   "title": "ゴムマリの業務AIエージェント、『不良分析』を提供開始",
-   "link": "https://ascii.jp/elem/000/004/453/4453858/?rss",
-   "source": "ASCII.jp",
-   "summary": "",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "release",
-   "published": "2026-11-22T08:00+09:00",
-   "via": "ASCII.jp",
-   "company": "ゴムマリ"
-  },
-  {
-   "id": "0c6e4dbf9aa6e507",
-   "title": "「バグマゲドン」はいつ終わるのか AIが壊す安全、AIが取り戻す安全",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rWW1DeWRYRGFnb2thekpoak1EQ01qekM1U1VsalE5a08zdWt4U24yck9CMWlGejc4Ym9HalQ3Y0hNZnZ0WmwwdXFoMlktZXhYdDNEaWRuOTlWYkJPN3g2RDYxSGpxUQ?oc=5",
-   "source": "株式会社エクサウィザーズ",
-   "summary": "「バグマゲドン」はいつ終わるのか AIが壊す安全、AIが取り戻す安全 株式会社エクサウィザーズ",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T07:53+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "09245ef50065da98",
-   "title": "人間の指示待ちをやめたAIエージェント――Orca Bots、GitHubの更新やメール受信で自動的に起動する",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE44M3lhYzVSdVZmamZsa1Q5VTczWENOZ2FITGdNQ2d1bWtERWQybTJJRWFzZXVIaHVXZy1pX3RwY0JRdw?oc=5",
-   "source": "shiritomo",
-   "summary": "人間の指示待ちをやめたAIエージェント――Orca Bots、GitHubの更新やメール受信で自動的に起動する shiritomo",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T07:34+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "61f3e13535da5cdb",
-   "title": "中小企業のAI導入はなぜ「広く浅く」にとどまるのか",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQzJGUEFnT3NRXzVwc3I4MHpaeVhUalRpRXJJRW0wVWs0LVM2NFhrNklwVWx4alY1LUd1djBjRGNpUGJ3eXF3R2lycGFXWFZPVWVXVWJXeXlldw?oc=5",
-   "source": "Forbes JAPAN",
-   "summary": "中小企業のAI導入はなぜ「広く浅く」にとどまるのか Forbes JAPAN",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T07:33+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "fd558afba5487d4f",
-   "title": "AI値下げをなぜ今歓迎？ アルトマン氏が語る、価格競争の先にあるOpenAIの勝ち筋（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vQ09UN0d4d0FMV0I2UlVRdlNTa1RZLWZka1M2Si03UEJFUzNWLWRpSlZhTnE2TVE5UEZVWi1hR2hJMVF1NlN5NEpoS2lyX21oU1c4aTVhcFNfM2FCakRYSzRER0VhbkVkZjlPbnBwTURjM3FlUGhzbjJ5UzJNZGc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "AI値下げをなぜ今歓迎？ アルトマン氏が語る、価格競争の先にあるOpenAIの勝ち筋（ビジネス＋IT） Yahoo!ニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T07:20+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "7aea35f3911e39bb",
-   "title": "「思考の整理」と「言語化」、「生成AI」と「紙に手書き」あなたならどっちを選ぶ？",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE14ME92dWptdHVzZFZ5SHNDZUduM2Jhbzl4V283Vi1XLU1tUWtoWWpaMUVIOTdKV2ktRXJER0xQV2VEZTkt?oc=5",
-   "source": "@DIME アットダイム",
-   "summary": "「思考の整理」と「言語化」、「生成AI」と「紙に手書き」あなたならどっちを選ぶ？ @DIME アットダイム",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T07:01+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "da9e94f9df03e602",
-   "title": "【ＡＩ半導体に激震】エヌビディア１４％急落、過去最高決算でも売り止まらず、フアン前ＣＥＯ退任と会計調査報道が重荷",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xZzUxNktPZWpwdW1TUTA1a25sS25XS0NNOHpjZmNFT2NacEsyNU0zZHk2TXJGTTRzNDlzcG1HNzQ3NnZWRWhYTi1KS0VFZmJzc1QydQ?oc=5",
-   "source": "https://kabu-ir.com/",
-   "summary": "【ＡＩ半導体に激震】エヌビディア１４％急落、過去最高決算でも売り止まらず、フアン前ＣＥＯ退任と会計調査報道が重荷 https://kabu-ir.com/",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T07:00+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "3ca62ef97fd81a1a",
-   "title": "次世代AIサーバーが置けない日本のデータセンター",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9abXZ0eEJnN0lrRkVwVXdsTWVNR05yYWJPd3pyaHN3YXZ0YmlldTM5RkVJWEJiaUNXVVlOV1BkLXFJYnlRdk9PYlhpRlE2amFtbXJkNlYwaDdJa0JxRUdj?oc=5",
-   "source": "日経クロステック",
-   "summary": "次世代AIサーバーが置けない日本のデータセンター 日経クロステック",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T06:51+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "a6fdc3d501303396",
-   "title": "リーマン予想の証明、Lean開発者らが「正しい」と声明 Claudeを使って発見（CNET Japan）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0ODN5Yy1ZNGxDUUZTaElIbzNnRS03YVVYOHIwdlBDdlIzanZSVm1OOHRENWZXbWt3emtORXlMZzJpT3VLQ3J6SFJkajQxUm1CdFlIRUVQODhYS21sY1BkNnlZZk5iRWJqNXBPclBPNlNBVnppcDBaQ1JPVkd4ekk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "リーマン予想の証明、Lean開発者らが「正しい」と声明 Claudeを使って発見（CNET Japan） Yahoo!ニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T06:39+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "7df48710689f208e",
-   "title": "OpenAI、ChatGPT Spaceを月額20ドルのPlus会員に開放、無料プランは依然利用不可",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nUm4xNUhfV0hrZFR0Z1RoVzhCSVAtdF9kMzBvby01cnRoRDB1QlBRS19pZDRyeGVCSm0yY2xvb2V0NU81LU1BM3BmWWpSNVE4ZjhNR0M3SEZTaE1jTnYxRTdqUUM3N1MzZ3FneHQ4Y0lvbUtX?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "OpenAI、ChatGPT Spaceを月額20ドルのPlus会員に開放、無料プランは依然利用不可 BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T06:25+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "2e4257f0da5971b8",
-   "title": "クラウドストライクのゼットスケーラー買収協議、AI主導の再編を象徴",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zWHJDYUFJVnpYNjJlbjk5TUItYmNtblFvazNPSC1ORksxbExFelpGUU8zQm5uZlZ5NEh1QURsWDRWWC1GdHRUQmR4ZG9Sa1hDRWdhT2hjOFA0ZDJuUXlLVjJsQXJEY2tkUTlRa0NfZjVZMFYxYnZZ?oc=5",
-   "source": "Bloomberg.com",
-   "summary": "クラウドストライクのゼットスケーラー買収協議、AI主導の再編を象徴 Bloomberg.com",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T06:23+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "957774c1becf59a0",
-   "title": "Googleが「Gemini 4 Neon」をリリース／「Chrome 158」登場 (ITmedia PC USER)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWgtMEZDMFhGd00tV2g4TU9FT3JaX2tXbloxcjVuTUZFcmVRS2IwbTZFZkg5ZWF0VlNHRERiaGQwYjRUdWhLRDRlMEpuZFUzbTE0NGhfeWM1MWpYTDJPUHpPV1Zka2V4MmJ5bVJMWnNwX2M2dW0wQ0psT09xOFdqTE55RUFEVklIZ3UxNlRB?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "Googleが「Gemini 4 Neon」をリリース／「Chrome 158」登場 (ITmedia PC USER) Yahoo!ニュース",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T06:05+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "74519aa9cc5d3eba",
-   "title": "AIに必要なのは知識か、企業独自の判断基準か？ 管理職調査で見えたAI活用の盲点",
-   "link": "https://kn.itmedia.co.jp/kn/article/2611/22/2000003384/",
-   "source": "ITmedia AI+",
-   "summary": "管理職を対象とした勤務先でのAI活用に関する調査では、半数以上が利用されなくなったAIツールや用途があると回答した。背景には、企業独自の判断基準に関わる課題があるようだ。",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T06:00+09:00",
-   "via": "ITmedia AI+"
-  },
-  {
-   "id": "c3e4bbddd0663cbb",
-   "title": "生成ＡＩを使った訪日客誘客策セミナー、上越市で観光関係者ら有効的な情報発信学ぶ",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkRE1mSk44Z0hpM3d0TVFSelRna041ZU8tekRQTER3Y2tLNGVlRlBQZU9LRXUzREdFQ1c3OFduU3RxX1d5bEtpM3Q3QzBzWlRvbnhuUFFpemhjdmkzakE?oc=5",
-   "source": "新潟日報",
-   "summary": "生成ＡＩを使った訪日客誘客策セミナー、上越市で観光関係者ら有効的な情報発信学ぶ 新潟日報",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T06:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "eae9d716a614c839",
-   "title": "【人工知能学会前会長・栗原聡インタビュー #4】AI時代の教育術｜生成AIで子どもの思考力が低下する？ AI教育に要注意の年代とは",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uX0FVYnYwZ3RrT3JRUlo5ampyNlNxYXhsLTJBc2l1cHh3TXVBVkNDakxGVGtGakpsSGNWbVRUQkVLZHo3WVVVWEYzYmpsVENv?oc=5",
-   "source": "新潮QUE",
-   "summary": "【人工知能学会前会長・栗原聡インタビュー #4】AI時代の教育術｜生成AIで子どもの思考力が低下する？ AI教育に要注意の年代とは 新潮QUE",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T05:02+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "572ea93a21c811c5",
-   "title": "「AI時代、沖縄の中小企業は生き残れるか」 生存戦略をコザで議論",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaaDY0WGJvRjc0OFNHZGVSTEMtQ1huU1d0RmNGMWpYLUV0d2FTcDU3cllBa2xKUWp4NkZWeGJXM2l2N1JiSS1GeEU5eEZRcHlnOHlKaWt0TVJINEluUlhNemZ3?oc=5",
-   "source": "琉球新報デジタル",
-   "summary": "「AI時代、沖縄の中小企業は生き残れるか」 生存戦略をコザで議論 琉球新報デジタル",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T05:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "45b5967a7433c84b",
-   "title": "日本企業AI導入の課題とヒントは？ エクサウィザーズ春田真社長に聞く【フォワードルッキング特別版】｜モーサテサタデー",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPN0RKZWxlY2s3UFF2bDdNbGdrajAtTmlCVGNzMHhZT0xtVDd0VndSWVZQck9SR2FaOW9nMWVaMElrbHN4dGUzNDd4eDJ6a3h2UndXdFhzcWdzOUFDWW1GdTRiLXJCZw?oc=5",
-   "source": "テレ東BIZ",
-   "summary": "日本企業AI導入の課題とヒントは？ エクサウィザーズ春田真社長に聞く【フォワードルッキング特別版】｜モーサテサタデー テレ東BIZ",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-22T04:01+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "ce95bef14f02517d",
-   "title": "アンソロピックも不発、AI相場の救世主は何か－ウォール街が模索",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tbXUtQ3ZMcV9yMFQ5bk0xV2hUaDNScWpaZjBYeUhFUkc2YXpzRS1FeTA0endrUTdHdEFUeVVibU1aYmhPRFJMYnlOQTUxWkE2djA4N2ZyS3Fud3dKbk9vQl9xNklMYlZxQTFaaVFtTnE4dExjekQw?oc=5",
-   "source": "Bloomberg.com",
-   "summary": "アンソロピックも不発、AI相場の救世主は何か－ウォール街が模索 Bloomberg.com",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T03:28+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "9bccee73d3a7fbbe",
-   "title": "35年前のSNESでChatGPTを動作させる、Super FX 2チップが処理を担う",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wZnZzUWtzSG11STZoeHR3MkN3YU9iWUtnOVFZbzF2bzd2SzF4YkM5U190WUR0RWdsb3ZDc2RrTGRmdVJSd1dVZzRidUFPYV9jR0tWTU9BS0VIb2dTNFdZMlpOSk1FelN5TExUX0RPajQ3WWVw?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "35年前のSNESでChatGPTを動作させる、Super FX 2チップが処理を担う BigGo ファイナンス",
-   "categories": [
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-22T03:25+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "728fab9ed96e07d6",
-   "title": "OpenAI、AIの思考過程を盗む攻撃の成功率を0.2%へ低減 GPT-6.2で多層防御を導入",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwek9aN1RWNkpxTXhuY2pPemNCLTZnM0t3dnhMQTN3M1ByTnV6UU1nSlZpX1kzZFg0WTZrblhOODl0cFl5M25IN0M1T2hvN2tjemtR?oc=5",
-   "source": "ビジネス+IT",
-   "summary": "OpenAI、AIの思考過程を盗む攻撃の成功率を0.2%へ低減 GPT-6.2で多層防御を導入 ビジネス+IT",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T03:00+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "6776b74b0bf387ea",
-   "title": "AI市場の衝撃、Anthropicの株価下落、Geminiのリリース、そしてイーロンの4億3500万ドルの賭け | #314｜Peter Diamandis",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13SzdRd3UtZnA0Rm5qcE1NdS1JOUo3SEdwME13SGlRUk9ROUFJcXZVWDlpZGM0R2s5LTVJZVJwSWZsc29ic2gyc2RPb1RwTklSZVZqRW11M2N4ZkJDZ1E?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "AI市場の衝撃、Anthropicの株価下落、Geminiのリリース、そしてイーロンの4億3500万ドルの賭け | #314｜Peter Diamandis BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T02:54+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "1913f5e37769828a",
-   "title": "OpenAIとGoogle、AI広告市場へ突入 ただし「注目の窓」は狭い",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkVU1uWlExemVRcGl1MGplWWtRRFJrejlrdFdoOHZBeU1Qa21iNWl2bDB0VHJHYkl6a0lSVWp3TWtqOTI3SHNDZnFYOG9wd0VmSzNZcGh1VWxwV2FDNGJFd0pvWi1sYUpOUHpQTFkwTVZ5cTdn?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "OpenAIとGoogle、AI広告市場へ突入 ただし「注目の窓」は狭い BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-22T02:25+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "fe3ab26fd8b5a2a1",
-   "title": "OpenAI、常時稼働AIエージェント「dots」をPlusに試験提供 法人向けも拡大",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hQXFNQzhOMVdCNEZoaG91RVNoQWx6d1d1eld5SkR1TWlzNEZPRzJneG55WkhrU0dlWlJLTVhPUG5kMEVoX0gxbW9wMS1KRVMtcHBj?oc=5",
-   "source": "ビジネス+IT",
-   "summary": "OpenAI、常時稼働AIエージェント「dots」をPlusに試験提供 法人向けも拡大 ビジネス+IT",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T23:20+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "aa7d9543a956f927",
-   "title": "AIの競合企業がオンライン商取引の混乱を防ぐためにオープンエージェンシープロトコルで協力",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjJrZ0xxdHBka1h4cUdVdzI2bG9yRk1JbnozMjJveDlqVGhFa00xTG8tR2k3TmRVU0E2eFFxdDZ2T2JqYzE1M21vRXNVRkdYUjkzMk9qTlU2WmMtdWcycHdUalBXbS01ZDZPQUxPOXM0ZHE1Mzh4YVJFRHdZNmxKZjNjRTR0UkdrcTFNTTVJQXRIcnVTS3Nwc2E5UG0wY0hnd2pzTi0wTVNkSEUwOFcxNTZ1QXdBVjRk?oc=5",
-   "source": "CoinDesk",
-   "summary": "AIの競合企業がオンライン商取引の混乱を防ぐためにオープンエージェンシープロトコルで協力 CoinDesk",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T23:00+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "cfc30dbef435d121",
-   "title": "AIエージェントは「仲間のAI」の助けが得られると思うと秘密を漏らしやすくなるという実験結果",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lZnRRTVJtbURMUlJrN3BZdVZLVjRmd3lDbXE0S0JlcHNUQVRjZ3ZlUTg1clZjQ3JuX3p1alNxcjk1eEJjUnRVMjFJUWI3dUc1U3RlbDhxYWNINHNnYUxpLUpsR0Q4T1Fsd1E?oc=5",
-   "source": "GIGAZINE",
-   "summary": "AIエージェントは「仲間のAI」の助けが得られると思うと秘密を漏らしやすくなるという実験結果 GIGAZINE",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T21:00+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "d253d136e5ec5451",
-   "title": "20万円切りで、最新スペックのノートPC これは正真正銘の「これで十分」だ",
-   "link": "https://ascii.jp/elem/000/004/453/4453842/?rss",
-   "source": "ASCII.jp",
-   "summary": "ノートPCが値上がり中の現在、有機ELディスプレー搭載で1kg以下、しかもCopilot＋ PCという超お買い得モバイルノートPCが登場。それが、日本エイサーの「Acer Swift Air 14 SFA14-61M-A56Y」です！",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T19:30+09:00",
-   "via": "ASCII.jp"
-  },
-  {
-   "id": "92a99ac81a1bc2c6",
-   "title": "ブキャナン氏とコリンズ氏：米国のAI半導体「100対1」の優位は現実だが、計画の「安全」の半分は実行されなかった",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WbkdEWHdEZGUxbEhsaDllcXZjaEV3am1nT0tpQzBWcmdwWWNnZTlDSVVLR29ubUt2V25RTlhPSmlvblhGcXJtcTRjMWFfSHpoNUhkeURlRjVVQQ?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "ブキャナン氏とコリンズ氏：米国のAI半導体「100対1」の優位は現実だが、計画の「安全」の半分は実行されなかった BigGo ファイナンス",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-21T19:08+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "2576abe03cbe27b5",
-   "title": "ARTEX、Check Pointが自律型AIエージェントによる攻撃の実態を明らかに",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmhaaENFSWg4U3VUb2tGcUY2YXBsTlc3bl9KZmk0Z2Nxb3ZDRHlrMGhzMzcyUXpoaXRIdktHLVZIUm5HaUlSbjM0dVRRNm1lSFJlYzVZVHZmdVhNRG9zYlFYQl9Td2d3QjZkS2FFdHRfaDhnSjBoM1ZYeXhUV09LOGpuZWhGbEFkZnA3WnR0Tml0TEZDTFNZ?oc=5",
-   "source": "Pasquale Pillitteri",
-   "summary": "ARTEX、Check Pointが自律型AIエージェントによる攻撃の実態を明らかに Pasquale Pillitteri",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T18:42+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "ce1315da828c950a",
-   "title": "FDUAが金融AIチェックシートを提供開始 生成AIに関する設問を追加",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wMnVTVUFJMEhxVW9LYi1fVW5HbERxV0JWZzBXNzlKdUMtR19RSHU1OW5kMjVqSWpxcktjdngyc25tRzRPTUJJ?oc=5",
-   "source": "Dellows News",
-   "summary": "FDUAが金融AIチェックシートを提供開始 生成AIに関する設問を追加 Dellows News",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T17:43+09:00",
-   "via": "Googleニュース「AI 規制・法律」"
-  },
-  {
-   "id": "ebaf06c26d1621dd",
-   "title": "ClaudeとChatGPT、1日違いでモバイル版をコード機能優先へ刷新",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JY3NRN1NTdm5HbVZ0aXg4RXN4M3BKZ3VNT1M5bVFOa0RqemM1bjY1YlVoV3ZLWmVxa3QtQ29JY3ozQQ?oc=5",
-   "source": "shiritomo",
-   "summary": "ClaudeとChatGPT、1日違いでモバイル版をコード機能優先へ刷新 shiritomo",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T17:36+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "99f7f6e8be2c7036",
-   "title": "KeyShot Studio 2026.3 がリリース！AIエージェント、クラウドストレージ、Part Variationsなど",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rdFU0SGlobEF0OG14YVg3UzR6M3ZSTVlSa0FPMUl5NVg5UHlPSkhQekVkOU92bGlBZ1RWZXBVWFFWZHZzYU14bll2bkVzSXB0UlNRZkZLaVhuVUxOanQ4M3g5U0s1ZFk?oc=5",
-   "source": "CGinterest",
-   "summary": "KeyShot Studio 2026.3 がリリース！AIエージェント、クラウドストレージ、Part Variationsなど CGinterest",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T17:30+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "f8d53a41b82dd920",
-   "title": "ＥＵ欧州委にサイバー攻撃、報道官は攻撃元への言及避ける…中国語のＡＩエージェント利用か",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5acjV0a2tiWXVEYzVjOF9IYlNxaFJUNEs3c002LWVZQVQxOGl0SFNJRWRiYmxobkpsaDBmcDRYMGtqVnNXdUFVSzFVaTJxdGFMdU9ORGdFV29TZGZfdUVFZlZR?oc=5",
-   "source": "読売新聞",
-   "summary": "ＥＵ欧州委にサイバー攻撃、報道官は攻撃元への言及避ける…中国語のＡＩエージェント利用か 読売新聞",
-   "categories": [
-    "genai",
-    "policy"
-   ],
-   "type": "news",
-   "published": "2026-11-21T17:23+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "8d2ab66fb20741fa",
-   "title": "米高校生の大学出願はAIが頼り、エッセーの代筆も 大学側は対応に苦慮",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiMkZXY3JVcXRMdkFZX0k4OEZKbEtqT1hoNWVzT2NHb3hicjU0VjZJRFduZTE2T2lqUXZjWVlhRHIxS0pSR0dyNnd6N0ZyY1l3YXc?oc=5",
-   "source": "CNN",
-   "summary": "米高校生の大学出願はAIが頼り、エッセーの代筆も 大学側は対応に苦慮 CNN",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-21T17:09+09:00",
-   "via": "Googleニュース「AI 規制・法律」"
-  },
-  {
-   "id": "136c7a8bf8bd2c81",
-   "title": "生成ＡＩ活用へ 岡山県警 岡山の企業と共同研究",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5S0twOV9vOHB0ZUVvVUtkbV9nOU1nX0Vpd1N6TERQbG1LMFZNZU9tUFJVZW55a2tIaEppMDNReV9qRlBKbnpLRXhvU2VVUTBQX3c?oc=5",
-   "source": "山陽新聞",
-   "summary": "生成ＡＩ活用へ 岡山県警 岡山の企業と共同研究 山陽新聞",
-   "categories": [
-    "biz",
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-11-21T17:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "21fda76ab0b759f1",
-   "title": "アップル、自律型AIエージェントを開発か―Macでのアプリ操作やコード作成を構想",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lUjllWFNHek1WQWNZd1lXakJBVlQ5dW92MHVHTy11dGpwUnpPU0EwbHcyS2h6b21MOExIQXZpTlRKOVhESGdmeHl1YzkzWkYzX1N6T2lKbVFvMXl1ek5ZUVVFMNIBaEFVX3lxTE5UY0R1MDRXenJwV0ZFV0VPUm13cmxGZlQ0OGFDOTZ0RnN2dGtIWFI0TENMRU10dy1LNFNyWDIzYzVWSUIyaTZIYVJVdXJsZDNSS3VEbjRXWlh0VERJNlFYSld4UVlKVUZP?oc=5",
-   "source": "財経新聞",
-   "summary": "アップル、自律型AIエージェントを開発か―Macでのアプリ操作やコード作成を構想 財経新聞",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T16:25+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "0836394f659aec03",
-   "title": "アップル、自律型AIエージェントを開発か―求人情報で判明、報道後に削除",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zaXJYc29DbkZ4XzFOTzN1cUw3SDlvM3Zsa0ZKRGxld0lXTWNsRjQ2WUk4X2NYQzlCMk1JZy1yWjFDRUVRSk5fdjNmSWdxMXZST2ZWcFJOWDRLQko3M1Vlem9Zd9IBaEFVX3lxTE1nbVF1VUgxQldsZG9UbnllMENRZXdSeW8zR1BGMHpJZG9fSU1CaUZLVFlWd1NwZ1N3SXdWM1BZbjJEVHJaY3FfNkUtNlQ3SzZyLWhXRnloODUzeUFkSVBmUGM2WGJJVkVJ?oc=5",
-   "source": "財経新聞",
-   "summary": "アップル、自律型AIエージェントを開発か―求人情報で判明、報道後に削除 財経新聞",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T16:00+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "d903ebc1485a8a88",
-   "title": "AI利用料値上げの足音──アンソロピック上場で判明、約144兆円の支払い契約",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3eTI5ZXlITlI2TFdIVkdOWFZQTm9nUVAwYUtCTnVMazNTa1ZoYjRXWVd6UFpOMVBaNjd0TkF4STNzM18yc21qUWJFRldEWGlkNHJXeC1VRW83QQ?oc=5",
-   "source": "Forbes JAPAN",
-   "summary": "AI利用料値上げの足音──アンソロピック上場で判明、約144兆円の支払い契約 Forbes JAPAN",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-11-21T16:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "55f2bee3ff867989",
-   "title": "生成AIで自社の業務を1つ自動化して帰る「もくもく会」を11月25日(水)に新宿で開催【生成AI実践会】",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05RC14Mkg0U2hPbjE1eUZVeDNEUXd3NW5rSEtURXpyeVZuTFE3WjJ1T2k5V1NvU3pFRHRDdEUyMDFBOWRNbXBHaTdWdUdrNU01TU5RcG9qRW5fMFJnNmZtUkFfdS0yQ2hZRkE?oc=5",
-   "source": "PR TIMES",
-   "summary": "生成AIで自社の業務を1つ自動化して帰る「もくもく会」を11月25日(水)に新宿で開催【生成AI実践会】 PR TIMES",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "release",
-   "published": "2026-11-21T15:00+09:00",
-   "via": "Googleニュース「AI 導入・活用」",
-   "company": "株式会社 経営参謀"
-  },
-  {
-   "id": "1c3b66d56122ddf8",
-   "title": "[AI-Driven Modernization] 既存コードからAIエージェント向けの仕様書を起こす「Reverse Spec Flow」を公開しました",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TV3RONXNYMHlDcU16SUFuaXR5Vi1KSWZsNGx4V3VUc3l5dWgtaGFBZHRqVXExYmtyc1pocnJfTFFOd2huMENMVTBZUTlzVExqUk5PaUVrM1Z4S0xCdlAzOEY5enNmZl9Ndkt3YlRadUg2c0hTN3diQ0dVd2s?oc=5",
-   "source": "Amazon Web Services",
-   "summary": "[AI-Driven Modernization] 既存コードからAIエージェント向けの仕様書を起こす「Reverse Spec Flow」を公開しました Amazon Web Services",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-11-21T14:54+09:00",
-   "via": "Googleニュース「AIエージェント」"
   }
  ]
 }
