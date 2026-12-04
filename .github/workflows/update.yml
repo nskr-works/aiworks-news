@@ -21,6 +21,8 @@ jobs:
       contents: write   # 取得した記事データ（docs/data.json など）をコミット・push するためだけに必要
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - uses: actions/setup-python@v7
         with:
