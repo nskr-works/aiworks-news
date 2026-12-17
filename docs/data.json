@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T19:09+09:00",
+ "updated_at": "2026-12-17T12:12+09:00",
  "collected_since": "2026-10-11T11:36+09:00",
  "categories": [
   {
@@ -29,6 +29,300 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "1808c9f1958776cd",
+   "title": "ChatGPTに「PayPayプラグイン」 会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
+   "source": "ITmedia AI+",
+   "summary": "例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T11:37+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "fef43831a093bb13",
+   "title": "ASUS、RTX Spark搭載の1.1LミニPC「ProArt GR1X」を108万5220円から",
+   "link": "https://ascii.jp/elem/000/004/461/4461731/?rss",
+   "source": "ASCII.jp",
+   "summary": "ASUS JAPANは、NVIDIA RTX Spark搭載の1.1LミニPC「ProArt GR1X」を3モデル発売。最大128GBの統合メモリを備え、生成AIや4:2:2動画編集に対応する。価格は108万5220円からで、12月18日と2027年1月15日に順次発売する。",
+   "categories": [
+    "biz",
+    "genai",
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-17T11:30+09:00",
+   "via": "ASCII.jp"
+  },
+  {
+   "id": "afe51e52d8888453",
+   "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+   "source": "ITmedia AI+",
+   "summary": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。報道写真家などの要望を受けた措置で、2027年1月には「Illustrator」などにも拡大する計画だ。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:57+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "8b6cb1fd9a1e7eb7",
+   "title": "グーグル、サイバー防御のための最上位モデル「Gemini Titanium」",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165491.html",
+   "source": "Impress Watch",
+   "summary": "Googleは16日(米国時間)、サイバー防御のためのサイバーセキュリティモデル「Gemini Titanium」を発表した。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:41+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "e26fd62866c47f12",
+   "title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+   "source": "ITmedia AI+",
+   "summary": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:26+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "4eb30b1740fbc17e",
+   "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+   "source": "ITmedia AI+",
+   "summary": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:20+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "5b1a258585818bc5",
+   "title": "4か国語対応・AI検索対策の飲食店ホームページを0円から。ROKKAKUが「ツナゲルくん」の申込受付を開始",
+   "link": "https://ascii.jp/elem/000/004/461/4461765/?rss",
+   "source": "ASCII.jp",
+   "summary": "",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:20+09:00",
+   "via": "ASCII.jp"
+  },
+  {
+   "id": "4003011267b05cef",
+   "title": "x3d(クロスサード)株式会社が北大阪商工会議所にて「生成AI実践活用研修」を実施（2026年12月12日・約70名参加）",
+   "link": "https://ascii.jp/elem/000/004/461/4461767/?rss",
+   "source": "ASCII.jp",
+   "summary": "",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:18+09:00",
+   "via": "ASCII.jp"
+  },
+  {
+   "id": "c075180f0877d3b0",
+   "title": "ROKKAKU、AIとSNSを実践で学ぶオンライン講座「ソダテルくん」の提供を開始",
+   "link": "https://ascii.jp/elem/000/004/461/4461769/?rss",
+   "source": "ASCII.jp",
+   "summary": "",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:10+09:00",
+   "via": "ASCII.jp"
+  },
+  {
+   "id": "a6a3cb36e3b2f70a",
+   "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+   "source": "ITmedia AI+",
+   "summary": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T09:05+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "8a0f70dcf2d018df",
+   "title": "アンソロピック、用途に適したモデルを自動選択する「モデルルーター(Auto)」",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165475.html",
+   "source": "Impress Watch",
+   "summary": "Anthropicは14日(米国時間)、タスクに応じて最適なモデルを自動で選択する「モデルルーター(Auto)」を、Claude Enterpriseの組織向けにベータ版として提供開始した。モデルルーターは、チャットとCoworkを統合したClaude全体で利用できる。",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T09:00+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "ebfbf2daf67c71f5",
+   "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+   "source": "ITmedia AI+",
+   "summary": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope Plus」による保護策や収益化戦略を聞いた。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T08:00+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "a6a81408e95af2b4",
+   "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+   "source": "ITmedia AI+",
+   "summary": "スパコンでも難しい“目先”の気象予測。その壁に、AIで突破口が開きつつある。物理モデルが使えない領域で、AIはなぜ降雨を予測できるのか。実現には何が難しく、どんな工夫をしたのか。開発を担当した同社予報センターの藤野純平氏に聞いた。",
+   "categories": [
+    "tech"
+   ],
+   "type": "news",
+   "published": "2026-12-17T08:00+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "bb005abd49a23225",
+   "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+   "source": "ITmedia AI+",
+   "summary": "テックタッチが「AI疲れ」に関する調査結果を発表した。業務で生成AIを日常的に利用する大手企業の従業員の約7割が業務時間の短縮を感じる一方、約4割が負担が増加したと回答した。",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:45+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "e1d0fe68f45d8229",
+   "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+   "source": "ITmedia AI+",
+   "summary": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違いと、全社で共有すべき「型」の作り方を聞いた。",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:00+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "caa70e97dd2291ea",
+   "title": "ローカルでDeepSeek-R1を利用 Ollamaで動作環境を構築",
+   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/063000557/120900007/",
+   "source": "日経クロステック",
+   "summary": "DeepSeek-R1は、手元のパソコン環境（ローカル環境）で動かせる。LLMをローカル環境で動作させるソフトウエアを使って実現できる。今回は「Ollama」を使ってDeepSeek-R1を動かせる環境の構築手順を解説する。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:00+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "a0779b8d907000d2",
+   "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+   "source": "ITmedia AI+",
+   "summary": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T06:44+09:00",
+   "via": "ITmedia AI+"
+  },
+  {
+   "id": "ff703f87f089c990",
+   "title": "最高峰はまだ先にある、「AIの高尾山問題」は日本の試金石",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00166/121400214/",
+   "source": "日経クロステック",
+   "summary": "「『なのか』と問う人が日本を壊す」。ここ数年の間に聞いた中で最も印象に残っている言葉である。「なのか問題」の提唱者が今度は「AIの高尾山問題」を指摘した。AIを使いこなす組織能力で後れを取る危険があるという警告である。",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-17T05:00+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "e6c269d4b37243e1",
+   "title": "AIに推される土台を固める 散らばった情報を束ねる「sameAs」とは",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400004/",
+   "source": "日経クロステック",
+   "summary": "検索サービスの変遷から、AIOを構成する主要な4つの施策、そして施策の効果測定方法までを書いた書籍の一部を転載します。第4回では、ウェブ上に散らばった情報を1つにまとめる仕組み「sameAs」について解説します。",
+   "categories": [
+    "biz"
+   ],
+   "type": "news",
+   "published": "2026-12-17T05:00+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "6b480c2fafcfa042",
+   "title": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03830/120700005/",
+   "source": "日経クロステック",
+   "summary": "生成AI（人工知能）が普及しIT業界全体の仕事も大きく変わりつつあるものの、ITエンジニアが自らの成長速度を落とす理由にはならない。企業が用意する環境や制度を生かしながら、AI時代に成長するエンジニアとはどのような人材なのか。",
+   "categories": [
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T05:00+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "4724afc6012e5900",
+   "title": "AI活用の恩恵に差、経営層への信頼度にも2倍超の開き PwC調査",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12231/",
+   "source": "日経クロステック",
+   "summary": "生成AI（人工知能）の活用について、従業員間での分断が起きている。AIを活用して恩恵を受ける少数層と、学習や成長の機会に恵まれていない多数層では、経営層への信頼度や仕事に対するモチベーションに大きな差があることがPwCコンサルティングの調査で分かった。調査対象は日本を含む48の国・地域の約5万人。",
+   "categories": [
+    "biz",
+    "genai"
+   ],
+   "type": "news",
+   "published": "2026-12-17T05:00+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "9749f825f02e4127",
+   "title": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/",
+   "source": "日経クロステック",
+   "summary": "病歴や個人の資産など機微なデータを扱う業務領域で、特定の業務に特化させた「バーティカルAI（人工知能）」が広がり始めた。医療では、内閣府の国家プロジェクト「戦略的イノベーション創造プログラム（SIP）」により国産の医療AIモデルの開発が進み、院内のサーバーで生成AIを動かす事例が出つつある。",
+   "categories": [
+    "biz",
+    "genai",
+    "policy"
+   ],
+   "type": "news",
+   "published": "2026-12-17T05:00+09:00",
+   "via": "日経クロステック"
+  },
   {
    "id": "bff5e17326f67e9b",
    "title": "AIは「使う」から「業務プロセスを書き直す」存在へ ～みずほFGに学ぶ、経営と現場をつなぐトランスフォーメーションと人材育成",
@@ -40084,300 +40378,6 @@
    "type": "news",
    "published": "2026-12-02T22:45+09:00",
    "via": "Googleニュース「AI 規制・法律」"
-  },
-  {
-   "id": "9f11932dd7e30b4c",
-   "title": "【2026最新】ガバメントAI「源内」とは？デジタル庁の生成AI基盤とできることを徹底解説",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qSFBiamRaQlNZOWhLNXllaXpPa0FOaDVpYW9wUmwtXzB1R1FpVXVYeHlCUFlzejBIbFVnZU9NZzRFSzczZlZuclUxZ1JxT3ZZZ0s1RlNTT1JiQlltcko5ZlJ6aWsyOUdh?oc=5",
-   "source": "AIsmiley",
-   "summary": "【2026最新】ガバメントAI「源内」とは？デジタル庁の生成AI基盤とできることを徹底解説 AIsmiley",
-   "categories": [
-    "genai",
-    "policy"
-   ],
-   "type": "news",
-   "published": "2026-12-02T22:11+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "678ce84105a9303e",
-   "title": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GcTZlSEw0YnNXMG1OOEJKSWFlVXl5UVBaYVBmRDloc3JjeE53d19zTUZTMk84Z0llcE5BX2ZjdlNkVWVxOEJ6MzcxZWMtNE9YQzhmZ21tMFF2NHlveGdaeHozWGlyeUxPZTRPcnZzdE1KZw?oc=5",
-   "source": "GIGAZINE",
-   "summary": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘 GIGAZINE",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T22:00+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "15897c87114d11ec",
-   "title": "【こいつ…動くぞ!】貴方の資料がヌルヌルうごく「Claude Motion」神ワザ6選",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6Uk9nR2F0THdqTEtMQ1Jtc3ROMjJjSVk3cy1STEkzOGo4Z0VpUmhJTGRSQkJNYndtRWdWdTR1Rl9QM0Y4Nzl0YlRWdXVGcFF0bTFV?oc=5",
-   "source": "ビジネス+IT",
-   "summary": "【こいつ…動くぞ!】貴方の資料がヌルヌルうごく「Claude Motion」神ワザ6選 ビジネス+IT",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T22:00+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "fed00e36ab583f50",
-   "title": "Google、Gemini 4のAIエージェントが数学論文6本を自動作成 人間は最初の指示だけ（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNT3JndXdTbThVcEllRk96QkxxRHliWHQyMXJaUzhTVkdsYXpobUVDS3p1SDlJV21Wek1PREdXQnhBb0xoY0lNZkpGdzdMTWtoRFhxc3NJSGEyU0JjVkRVb29ZZkRXU0pZV2JtZUR6Q0E2OEpwZ25Rd0x4ZGZVX0E?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "Google、Gemini 4のAIエージェントが数学論文6本を自動作成 人間は最初の指示だけ（ビジネス＋IT） Yahoo!ニュース",
-   "categories": [
-    "genai",
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-12-02T21:55+09:00",
-   "via": "Googleニュース「Claude・Gemini」"
-  },
-  {
-   "id": "1de1d8b6f88eac7a",
-   "title": "コントローラーまで組み替えられるポータブルゲーミングPC！ メモリ64GB・2TB SSD搭載の「AYANEO 3」が20万円切り",
-   "link": "https://ascii.jp/elem/000/004/456/4456602/?rss",
-   "source": "ASCII.jp",
-   "summary": "AYANEOのポータブルゲーミングPC「AYANEO 3 バリューパック」がAmazonのブラックフライデーセールの対象に。参考価格211,909円から8％オフの194,956円で販売中。AMD Ryzen AI 9 HX 370と64GBメモリ、2TB SSDを搭載。コントローラーモジュールを付け替えて、遊ぶゲームや自分の好みに合わせてボタン配置を変更できる。性能だけでなく、操作性にもこだわって",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-12-02T21:50+09:00",
-   "via": "ASCII.jp"
-  },
-  {
-   "id": "596c9ba554bda2a6",
-   "title": "AI半導体の密輸防止へ、マレーシアが米国にNVIDIA輸入企業リストを要求、ブラックリスト業者を排除",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiYnNGaWZadXRTYmkwdV9pOXBCMnJrdFBLc0xCcWVIRDVmN2g5STZQWWVtRTVTVDFGVnZ3TmNvREZ2VjBhTkpld2drRkRnOXNGSWFGWEpoQ2lFZVdFaTBZUkUwaDlTcTdJMVBId3gzQWxYVDNs?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "AI半導体の密輸防止へ、マレーシアが米国にNVIDIA輸入企業リストを要求、ブラックリスト業者を排除 BigGo ファイナンス",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-12-02T21:36+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "eeecbad9c0027643",
-   "title": "チーム向けAIエージェント「TANKA」、AIアシスタントに“電話”で進捗確認と指示ができる新機能「アシスタント通話」を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XbzE1SWIzSVRBX25ZSW1vNWNab0ZZUms3Y0xqY0VqZmloT0Q2OW81cnU0c2o0ZFZ3RmdTWEd6ZFRtVnBEZFQzel9KSzh1R0hYMHg0U25yc0k4RWRPUUFreEZYWDduQXcyZWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "チーム向けAIエージェント「TANKA」、AIアシスタントに“電話”で進捗確認と指示ができる新機能「アシスタント通話」を提供開始 PR TIMES",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "release",
-   "published": "2026-12-02T21:30+09:00",
-   "via": "PR TIMES（AI）",
-   "company": "MoreClick株式会社"
-  },
-  {
-   "id": "d2a66c01ffb6b822",
-   "title": "20代転職希望者が生成AIを活用する場面 3位「自己分析やキャリアの棚卸し」、2位「応募書類などの作成・添削」、1位は？",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsNDZNMlNWaUpGMzhaOXFwQnE3ekRRMEtnd3dPN2NHbUdiNHNZbVhocjdGclA5NEpnc2swSUpycmRxM1dRVDRBdUJRM3NlcEFpX1NaVzlUdkVpZXlNT0FzTmFRNllMd1No?oc=5",
-   "source": "J-CAST ニュース",
-   "summary": "20代転職希望者が生成AIを活用する場面 3位「自己分析やキャリアの棚卸し」、2位「応募書類などの作成・添削」、1位は？ J-CAST ニュース",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T21:15+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "552311152f579761",
-   "title": "OpenAIの内部モデルがテンソル幾何学の新枠組みを構築、AIが初めて人類数学の「凸包」を飛び出すと指摘される",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaU0g4TlBqUW1wUk1Gb0UzOWpaWGJGRjNBWFVHLWJnSUVTY3U0UXpaUTJFZWFyQVpGVUdOVXJVeW1fUVZJd1NoR3FEUnlDb0plTU1iSVduQklJMzBTYnJwcmc1RXViQ05McVhSU3lfRXpNamRl?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "OpenAIの内部モデルがテンソル幾何学の新枠組みを構築、AIが初めて人類数学の「凸包」を飛び出すと指摘される BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T21:06+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "0444659a3d848035",
-   "title": "OpenAI、米国でChatGPTアカウント向けギフトカードを発売",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGg3U1k0Mmlhd094TjliV1ZBTG1QekZTUnd1eFB5Z2NCNE1hTkJiMjFEdy1Rbno5Y1dkWnlVOUw2ZWN2dThzcGtvczIyMTVLaHA3YXJpY0dqak5IbVI2R3ZrUDY3SkFZem5MeGtreFV4S0w0ai1VdS1HLXZ3aWlUUVA5d0NvQnpHb1Y1UEp4cUlPTFpHVktMM3d6Y3U?oc=5",
-   "source": "Mezha.net",
-   "summary": "OpenAI、米国でChatGPTアカウント向けギフトカードを発売 Mezha.net",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T20:51+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "4f2649b9f2135ac2",
-   "title": "Photoshop生成AIの使い方ガイド！機能・プロンプトのコツも解説",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Mk94QVFXaS1VQmRSclVPcl9WU0szelZKWkJCUTdIU3AwbjBjSEoxdVJaSXlhQWNhS3czbzZJa1R6alF2NGpTdkhHalBYVTNXTm1vcmhsTG5pNXJaNDBsTUI4dGttMTNzcFE?oc=5",
-   "source": "AIsmiley",
-   "summary": "Photoshop生成AIの使い方ガイド！機能・プロンプトのコツも解説 AIsmiley",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T20:42+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "65f35bb22ccd85eb",
-   "title": "生成AI利用率63.7％、1年でほぼ倍増 博報堂DY調査、AIを「疑いながら使う」生活者の実態",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GZlloRmpSNTdYV3VtdVBaU0pKV1UwWHpFMDJ0d0prdVhNd3NmX1FUYXg5TzF4T0RRX21Tam1wd0daMEhFTnN3NlVYM3oycjY4bXRROVNYUXpHU2JCaEE?oc=5",
-   "source": "電波タイムズ",
-   "summary": "生成AI利用率63.7％、1年でほぼ倍増 博報堂DY調査、AIを「疑いながら使う」生活者の実態 電波タイムズ",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T20:17+09:00",
-   "via": "Googleニュース「生成AI」"
-  },
-  {
-   "id": "ab83e15255858835",
-   "title": "Ｈｍｃｏｍｍ、QNAP製品を活用した企業向けAI基盤 Voice AI Agent Platform ZBOX月額9万8千円から提供予定",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YczdWZjI4STUxSEdxeklvSFJpbmZTQmxTTnVPSFNQa3N4anY4MUdPbDBUdUFOd3ZYYmllRlQ5QVpRaVNwZ0FRNm1uSkVNYjRPUmxWa1R6VUc5TUxSbGRZMTJqWGFJY1FKNHhj?oc=5",
-   "source": "時事ドットコム",
-   "summary": "Ｈｍｃｏｍｍ、QNAP製品を活用した企業向けAI基盤 Voice AI Agent Platform ZBOX月額9万8千円から提供予定 時事ドットコム",
-   "categories": [
-    "biz"
-   ],
-   "type": "release",
-   "published": "2026-12-02T20:16+09:00",
-   "via": "Googleニュース「AI 導入・活用」",
-   "company": "Ｈｍｃｏｍｍ"
-  },
-  {
-   "id": "ea3564f8368afcc0",
-   "title": "米国で広がる行政×AIエージェント─“量と質”の人手不足への対応策：第1回",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtQjVyOGkxbnRTSFVlcFg2eDZySXRhN1dnSzVzNFQzdGJGNnVZZVNtek5ad0NsYUdUNElpSHBPLU42ZFM3M1lBOXlfeWlES1Fsb3lv?oc=5",
-   "source": "IT Leaders",
-   "summary": "米国で広がる行政×AIエージェント─“量と質”の人手不足への対応策：第1回 IT Leaders",
-   "categories": [
-    "biz",
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T20:12+09:00",
-   "via": "Googleニュース「AIエージェント」"
-  },
-  {
-   "id": "5d0b06dc870e55a0",
-   "title": "ダニエル・ココタジロ：Hugging Faceを攻撃したOpenAIエージェント群「スウォーム」の内幕——AIによる支配の確率は70%と語る理由",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PR09aeHczZ19Sb2U1ajBBdjRfdGw1elpqRHUzUGdxcHdxMTR3MnM5c3ZNVmFoSDBCb1J4Z2UzYmhMeGJZUU1hSjU1RnpzMTN1aGZGQThmX1Nkdw?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "ダニエル・ココタジロ：Hugging Faceを攻撃したOpenAIエージェント群「スウォーム」の内幕——AIによる支配の確率は70%と語る理由 BigGo ファイナンス",
-   "categories": [
-    "genai"
-   ],
-   "type": "news",
-   "published": "2026-12-02T20:08+09:00",
-   "via": "Googleニュース「ChatGPT・OpenAI」"
-  },
-  {
-   "id": "8c3e3e6615c9b461",
-   "title": "AI法、2026年12月2日からヌーディファイアプリと非同意の親密なディープフェイクを禁止",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWJiVUdvcVNKUzlDQkg3MGJON1pCdVhXaGoyWHZQNjBlaUZpMTYySjNiSXVUU2l3X282S2F1bU0zeGRsbGJBRU9jRi04U054bnNyTUJ1Z2tDenU3czdwcUhpWmxnaWVMNUNTU3ZMRmE3ZUJPREdMTko0OUM3STE3Qm1ldnkwenZ6TDBESHZ0Mk1FdnNpNmpFbHNPQkVGbWJEWEVwYmtrc3Nkdw?oc=5",
-   "source": "Meteora Web",
-   "summary": "AI法、2026年12月2日からヌーディファイアプリと非同意の親密なディープフェイクを禁止 Meteora Web",
-   "categories": [
-    "policy"
-   ],
-   "type": "news",
-   "published": "2026-12-02T19:14+09:00",
-   "via": "Googleニュース「AI 規制・法律」"
-  },
-  {
-   "id": "5ac4e65388873901",
-   "title": "ヌーディファイアプリ禁止、AI法が2026年12月2日から適用",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWJiVUdvcVNKUzlDQkg3MGJON1pCdVhXaGoyWHZQNjBlaUZpMTYySjNiSXVUU2l3X282S2F1bU0zeGRsbGJBRU9jRi04U054bnNyTUJ1Z2tDenU3czdwcUhpWmxnaWVMNUNTU3ZMRmE3ZUJPREdMTko0OUM3STE3Qm1ldnkwenZ6TDBESHZ0Mk1FdnNpNmpFbHNPQkVGbWJEWEVwYmtrc3Nkdw?oc=5",
-   "source": "Meteora Web",
-   "summary": "ヌーディファイアプリ禁止、AI法が2026年12月2日から適用 Meteora Web",
-   "categories": [
-    "policy"
-   ],
-   "type": "news",
-   "published": "2026-12-02T19:14+09:00",
-   "via": "Googleニュース「AI 規制・法律」"
-  },
-  {
-   "id": "4b7f9660d6c60346",
-   "title": "MUFG、AWSを主要AIプロバイダーの一つに選定 「AIネイティブ企業」への変革を推進",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tZlBSX0FKOElCb0ZpVExNVkpvM2NRVWJ4aWp2QzVyMllTMm5tcVpfTGlLbjhmR2dXZVFSRHRYb3ZKb1dMTlIzdW9FSWFpWU1GaGpCQ3FSeUVrQQ?oc=5",
-   "source": "EnterpriseZine",
-   "summary": "MUFG、AWSを主要AIプロバイダーの一つに選定 「AIネイティブ企業」への変革を推進 EnterpriseZine",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-12-02T18:55+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "183ea19b771a7040",
-   "title": "AI活用前に比べ社風・企業らしさが「明確になった」が「不明確になった」を20ポイント上回る—電通調べ",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhMEFOWUpkdUJaS2hQa0ZUNXk2TjJDRHp3eS1ZT09vV0FqVnJkWXlvSE80NVQ2S2NIVTczMjl0UmU2ZWJUYmktZmpn?oc=5",
-   "source": "HRzine",
-   "summary": "AI活用前に比べ社風・企業らしさが「明確になった」が「不明確になった」を20ポイント上回る—電通調べ HRzine",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-12-02T18:52+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "17d29db02d56d27b",
-   "title": "独インフィニオンCEO「AI向けパワー半導体の需給逼迫、27年中続く」",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGRUlkQTFDV25kVzhYMFFBdnRvVWxUUGRyc1BjTG1WNmJOOTRFYTJobFZXYTVzUDhMUURPOTZfZ2ZRSnJaTjRLUUtNbUV5R3RQNkxFOUVYN3FfbUZ6VXdOc21MOTNvSENsWTlnQQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "独インフィニオンCEO「AI向けパワー半導体の需給逼迫、27年中続く」 日本経済新聞",
-   "categories": [
-    "tech"
-   ],
-   "type": "news",
-   "published": "2026-12-02T18:50+09:00",
-   "via": "Googleニュース「AI 半導体・エヌビディア」"
-  },
-  {
-   "id": "f726fbba7c0e0b9d",
-   "title": "スウェーデン発の法務AI「Legora」が日本で本格展開へ、弁護士ドットコム／グロービングと提携",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zeHlld2JEU3VRMDBlY3JJTzdUUXM0ZjRhNnRSRWpnTEwxdjA3bzljekpxdVFtUU44WHk5T3NYVFIydnB6RlVSUWZXWGNkRy15MXRwdjhn?oc=5",
-   "source": "EnterpriseZine",
-   "summary": "スウェーデン発の法務AI「Legora」が日本で本格展開へ、弁護士ドットコム／グロービングと提携 EnterpriseZine",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-12-02T18:40+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
-  },
-  {
-   "id": "8732f791e3776453",
-   "title": "AIに選ばれる企業の条件とは 博報堂DY・森氏、実績と第三者評価の重要性を指摘",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83ZFlhb0VWN2Z2UmlvLVNaT3hhNTM4QzRVYmd3dWJaaUNZQ2gzdGItWmN2MXJjZnVDUUhpWDBrTXpnb29vbWlGYmZ1bjNYX3VNQk5rQjJpM1hLZGFnV2c?oc=5",
-   "source": "電波タイムズ",
-   "summary": "AIに選ばれる企業の条件とは 博報堂DY・森氏、実績と第三者評価の重要性を指摘 電波タイムズ",
-   "categories": [
-    "biz"
-   ],
-   "type": "news",
-   "published": "2026-12-02T18:36+09:00",
-   "via": "Googleニュース「AI 導入・活用」"
   }
  ]
 }
